@@ -193,7 +193,21 @@
     "lat": 51.2020729,
     "lon": 4.4222488,
     "geocode_query": "August Belgium",
-    "geocode_display_name": "August, Jules Bordetstraat, 't Groen Kwartier, Haringrode, Antwerpen, Vlaanderen, 2018, België / Belgique / Belgien"
+    "geocode_display_name": "August, 1, Albert Claudestraat, 't Groen Kwartier, Haringrode, Antwerpen, Vlaanderen, 2018, België / Belgique / Belgien"
+  },
+  {
+    "name": "BABA",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/baba/",
+    "description": "Intimate, spirited and full of character, BABA is where chef Beata Śniechowska gives Polish flavours a distinctly personal interpretation. Drawing on childhood memories, seasonal produce and international inspiration, her cooking balances apparent simplicity with remarkable attention to detail. Art, craftsmanship and an intriguing selection of wines and cocktails add to the experience. A small restaurant with a big personality and a fresh perspective on Polish cuisine. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-15.33.13.png",
+    "address": "",
+    "city": "",
+    "lat": 53.27976,
+    "lon": 21.58871,
+    "geocode_query": "BABA Poland",
+    "geocode_display_name": "Baba, gmina Łyse, powiat ostrołęcki, województwo mazowieckie, 07-436, Polska"
   },
   {
     "name": "Bader Hotel",
@@ -232,8 +246,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2025/07/platos_02.1800x0.jpg",
     "address": "",
     "city": "",
-    "lat": 42.8942471,
-    "lon": -2.1705785,
+    "lat": 42.8942266,
+    "lon": -2.1726309,
     "geocode_query": "Bakea Spain",
     "geocode_display_name": "Bakea, Altsasu / Alsasua, Sakana, Navarra, Navarra / Nafarroa, 31800, España"
   },
@@ -456,8 +470,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/09/IMG_2539.jpg.webp",
     "address": "",
     "city": "",
-    "lat": 47.4923156,
-    "lon": 19.0631469,
+    "lat": 47.4923265,
+    "lon": 19.0631422,
     "geocode_query": "Brody House Hungary",
     "geocode_display_name": "Brody House, 10, Bródy Sándor utca, Palotanegyed, VIII. kerület, Budapest, 1088, Magyarország"
   },
@@ -474,6 +488,20 @@
     "lon": 16.356417,
     "geocode_query": "Bruder Austria",
     "geocode_display_name": "Bruder, 20, Windmühlgasse, Untere Windmühle, Mariahilf, Katastralgemeinde Mariahilf, Mariahilf, Wien, 1060, Österreich"
+  },
+  {
+    "name": "BRUT Bistro",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/brut-bistro/",
+    "description": "In Gdańsk’s evolving Dolne Miasto, BRUT is the kind of neighbourhood bistro that makes you want to linger. Chef Janek Wojtalik brings together confident, ingredient-led cooking, Polish roots and international influences, while sommelier Maciej Łyko gives the wine list real personality. No unnecessary fuss, just generous flavours, thoughtful craftsmanship and a genuine love of good food and wine. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-14.18.10.png",
+    "address": "",
+    "city": "",
+    "lat": 55.949959,
+    "lon": -3.1835149,
+    "geocode_query": "BRUT Scotland",
+    "geocode_display_name": "art brut, 30, St Mary's Street, Canongate, Old Town, City of Edinburgh, Alba / Scotland, EH1 1SU, United Kingdom"
   },
   {
     "name": "Brutes",
@@ -630,6 +658,20 @@
     "geocode_display_name": "Caro, Roquetes, Baix Ebre, Tarragona, Catalunya, 43520, España"
   },
   {
+    "name": "Celentano’s",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/celentanos/",
+    "description": "Fermentation, preservation and whole-animal cooking are not passing trends here, but part of a broader appreciation for ingredients and the work behind them. This Glasgow restaurant brings an Italian sensibility to Scottish produce, making room for both tradition and experimentation. A kitchen that understands that good cooking often begins long before the food reaches the stove. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/COCKTAILS-scaled-1.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.8619149,
+    "lon": -4.2350138,
+    "geocode_query": "Celentano’s Scotland",
+    "geocode_display_name": "Celentano's, 28, Cathedral Square, Cathedral Precinct, Calton, Glasgow, Glasgow City, Alba / Scotland, G4 0XA, United Kingdom"
+  },
+  {
     "name": "Celler Tonet",
     "country": "Spain",
     "category": "Restaurant",
@@ -756,6 +798,20 @@
     "geocode_display_name": "Convento do Espinheiro, Estrada do Espinheiro, Espinheiro, Patão, Canaviais, Évora, 7002-502, Portugal"
   },
   {
+    "name": "Crabshakk",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/crabshakk/",
+    "description": "Scotland’s coastline offers far more than the usual seafood favourites. By putting fish and shellfish at the centre of its identity, this Glasgow restaurant invites guests to explore the richness of the country’s waters. Its straightforward cooking keeps the focus on the catch itself. The important conversation is not only about what tastes good, but also about how it was caught and what we leave in the sea. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-14.23.16.png",
+    "address": "",
+    "city": "",
+    "lat": 55.8770927,
+    "lon": -4.2901701,
+    "geocode_query": "Crabshakk Scotland",
+    "geocode_display_name": "Crabshakk, 18, Vinicombe Street, Hillhead, West End, Glasgow, Glasgow City, Alba / Scotland, G12 8BG, United Kingdom"
+  },
+  {
     "name": "Culinarium Alpinum",
     "country": "Switzerland",
     "category": "Hotel",
@@ -764,10 +820,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/09/Herbergszimmer_I-scaled-1.jpg",
     "address": "",
     "city": "",
-    "lat": 46.955503,
-    "lon": 8.3694364,
+    "lat": 46.9554421,
+    "lon": 8.3693747,
     "geocode_query": "Culinarium Alpinum Switzerland",
-    "geocode_display_name": "Culinarium Alpinum, 18, Mürgstrasse, Stans, Nidwalden, 6370, Schweiz / Suisse / Svizzera / Svizra"
+    "geocode_display_name": "Culinarium Alpinum, Mürgstrasse, Stans, Nidwalden, 6371, Schweiz / Suisse / Svizzera / Svizra"
   },
   {
     "name": "Culler de Pau",
@@ -994,6 +1050,48 @@
     "geocode_display_name": "el Ventador, Sant Climent Sescebes, Alt Empordà, Girona, Catalunya, 17708, España"
   },
   {
+    "name": "Eleanore",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/eleanore/",
+    "description": "A neighbourhood bistro doesn’t need to reinvent the wheel. At Eleanore, seasonal Scottish ingredients and a relaxed approach to dining take precedence over spectacle. Its connection to The Little Chartroom and Ardfern also raises an interesting question: could sharing knowledge, skills and ingredients between small restaurants be a more intelligent way of working? 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-13.55.37-785x1024.png",
+    "address": "",
+    "city": "",
+    "lat": 55.9617202,
+    "lon": -3.1798783,
+    "geocode_query": "Eleanore Scotland",
+    "geocode_display_name": "eleanore, 30-31, Albert Place, Lorne, Hillside, Leith, City of Edinburgh, Alba / Scotland, EH7 5HN, United Kingdom"
+  },
+  {
+    "name": "Eleven Fifty Five",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/eleven-fifty-five/",
+    "description": "A neighbourhood bistro with an eye on the Scottish larder. Seasonal produce, independent suppliers and straightforward cooking form the basis of this Glasgow address. Rather than chasing novelty, the kitchen finds interest in good ingredients and the relationships behind them. Sometimes the most meaningful progress in food comes from doing the simple things consistently well. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-14.12.17.png",
+    "address": "",
+    "city": "",
+    "lat": 55.8649514,
+    "lon": -4.2853667,
+    "geocode_query": "Eleven Fifty Five Scotland",
+    "geocode_display_name": "Eleven Fifty Five, 1155, Argyle Street, Cranstonhill, Kelvingrove, Finnieston, Glasgow, Glasgow City, Alba / Scotland, G3 8TB, United Kingdom"
+  },
+  {
+    "name": "Eliksir",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/eliksir/",
+    "description": "At Eliksir, the boundaries between restaurant and cocktail bar are delightfully blurred. Food and drinks are treated as equal partners, with a creative cocktail programme that goes far beyond the usual classics. The kitchen puts local ingredients in the spotlight, while the option of pairing cocktails with the tasting menu offers a playful alternative to traditional wine matching. An inventive destination for curious palates and anyone who enjoys a little surprise. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-15.45.44.png",
+    "address": "",
+    "city": "",
+    "lat": 51.6697954,
+    "lon": 16.5274847,
+    "geocode_query": "Eliksir Poland",
+    "geocode_display_name": "Eliksir, 15a, Osiedle Kazimierza Wielkiego, Góra, gmina Góra, powiat górowski, województwo dolnośląskie, 56-200, Polska"
+  },
+  {
     "name": "Encanto",
     "country": "Portugal",
     "category": "Restaurant",
@@ -1006,6 +1104,20 @@
     "lon": -9.1414711,
     "geocode_query": "Encanto Portugal",
     "geocode_display_name": "Encanto, 10, Largo de São Carlos, Chiado, Santa Maria Maior, Madalena, Lisboa, 1200-410, Portugal"
+  },
+  {
+    "name": "Epoka",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/epoka/",
+    "description": "At Epoka, Polish culinary history becomes a fascinating journey of discovery. Inspired by centuries-old cookbooks and forgotten recipes, chef Marcin Przybysz revisits the flavours that once shaped the country’s food culture, giving them an entirely contemporary expression. Every course tells a story, brought to life through meticulous technique, imagination and a striking sense of detail. Set in elegant historic surroundings, this is Polish heritage seen through a wonderfully creative lens. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/menu2.jpg",
+    "address": "",
+    "city": "",
+    "lat": 52.2420686,
+    "lon": 21.0139784,
+    "geocode_query": "Epoka Poland",
+    "geocode_display_name": "Epoka, 3, Ossolińskich, Staromiejskie, Śródmieście Północne, Śródmieście, Warszawa, województwo mazowieckie, 00-072, Polska"
   },
   {
     "name": "EquiTable",
@@ -1103,7 +1215,7 @@
     "lat": 59.0494615,
     "lon": 10.020538,
     "geocode_query": "Farris Bad Norway",
-    "geocode_display_name": "Farris Bad, Stavernsveien, Hammerdalen, Tenvik, Sanden, Larvik, Vestfold, 3264, Norge"
+    "geocode_display_name": "Farris Bad, Stavernsveien, Batteritomta, Sanden, Larvik, Vestfold, 3264, Norge"
   },
   {
     "name": "Faz Frio",
@@ -1118,6 +1230,20 @@
     "lon": -9.1469734,
     "geocode_query": "Faz Frio Portugal",
     "geocode_display_name": "Faz Frio, 96, Rua Dom Pedro V, Santo António, Misericórdia, Lisboa, 1250-083, Portugal"
+  },
+  {
+    "name": "Fin & Grape",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/fin-grape/",
+    "description": "Good seafood begins with good decisions at sea. This Edinburgh neighbourhood restaurant puts Scottish fish at the heart of its menu, with an emphasis on quality sourcing and uncomplicated cooking. The wine list adds another layer of provenance, celebrating producers who care about their craft. A relaxed place where the pleasure of eating and an appreciation of origin go hand in hand. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-14.37.58-1024x1015.png",
+    "address": "",
+    "city": "",
+    "lat": 55.9337396,
+    "lon": -3.2108981,
+    "geocode_query": "Fin & Grape Scotland",
+    "geocode_display_name": "Fin & Grape, 19, Colinton Road, Church Hill, Morningside, City of Edinburgh, Alba / Scotland, EH10 5DP, United Kingdom"
   },
   {
     "name": "Fishølogy",
@@ -1456,6 +1582,20 @@
     "geocode_display_name": "Hermetikken, Badehusgata, Jammerdalen, Nylund, Storhaug, Stavanger, Rogaland, 4014, Norge"
   },
   {
+    "name": "Heron",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/heron-2/",
+    "description": "The best ingredients rarely need much explaining. Drawing on Scotland’s rich larder of seafood, meat and vegetables, this Leith restaurant builds its identity around produce and the people behind it. Its contemporary cooking has ambition, but also a clear connection to its surroundings. A reminder that a strong culinary identity begins with understanding the place you cook in. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-14.04.43.png",
+    "address": "",
+    "city": "",
+    "lat": 55.9748083,
+    "lon": -3.1719509,
+    "geocode_query": "Heron Scotland",
+    "geocode_display_name": "Heron, 87-91a, Henderson Street, The Shore, North Leith, Leith Harbour & Newhaven, City of Edinburgh, Alba / Scotland, EH6 6ED, United Kingdom"
+  },
+  {
     "name": "Heunisch & Erben",
     "country": "Austria",
     "category": "Restaurant",
@@ -1747,7 +1887,7 @@
     "lat": 63.7293655,
     "lon": 8.8288717,
     "geocode_query": "Hotel Frøya Norway",
-    "geocode_display_name": "Hotell Frøya, Sørveien, Midtsian, Grønnskaget, Sistranda, Frøya, Trøndelag, 7260, Norge"
+    "geocode_display_name": "Hotell Frøya, Rådhusgata, Midtsian, Grønnskaget, Sistranda, Frøya, Trøndelag, 7260, Norge"
   },
   {
     "name": "Hotel Gilbert",
@@ -1929,7 +2069,7 @@
     "lat": 60.391323,
     "lon": 5.3233467,
     "geocode_query": "Hotel Norge by Scandic Norway",
-    "geocode_display_name": "Hotel Norge by Scandic, Krinkelkroken, Sentrum, Skuteviken, Bergenhus, Bergen, Vestland, 5015, Norge"
+    "geocode_display_name": "Hotel Norge by Scandic, Torggaten, Sentrum, Skuteviken, Bergenhus, Bergen, Vestland, 5015, Norge"
   },
   {
     "name": "Hotel Pilar",
@@ -1943,7 +2083,7 @@
     "lat": 51.2086144,
     "lon": 4.3922893,
     "geocode_query": "Hotel Pilar Belgium",
-    "geocode_display_name": "Hotel Pilar, 32-34, Leopold de Waelplaats, Zuid, Antwerpen, Vlaanderen, 2000, België / Belgique / Belgien"
+    "geocode_display_name": "Hotel Pilar, Verschansingstraat, Zuid, Antwerpen, Vlaanderen, 2000, België / Belgique / Belgien"
   },
   {
     "name": "Hotel Pulitzer",
@@ -1957,7 +2097,7 @@
     "lat": 33.2529651,
     "lon": -8.5024832,
     "geocode_query": "Hotel France",
-    "geocode_display_name": "Hotel France ( Ex Atlantis ), Avenue Suez, Place El Hansali, Place El Hansali ساحة الحنصلي, 2ème Arrondissement, pachalik d'El Jadida ⵍⵊⴰⴷⵉⴷⴰ الجديدة, Province d'El Jadida إقليم الجديدة, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 24010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
+    "geocode_display_name": "Hotel France ( Ex Atlantis ), Avenue Moulay Abdelhafid, Port d'El Jadida, Place El Hansali ساحة الحنصلي, 2ème Arrondissement, pachalik d'El Jadida ⵍⵊⴰⴷⵉⴷⴰ الجديدة, Province d'El Jadida إقليم الجديدة, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 24010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
   },
   {
     "name": "Hotel Rum",
@@ -1999,7 +2139,7 @@
     "lat": 47.3768257,
     "lon": 8.5393966,
     "geocode_query": "Hotel Schweizerhof Switzerland",
-    "geocode_display_name": "Hotel Schweizerhof, Bahnhofpassage, City, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+    "geocode_display_name": "Hotel Schweizerhof, Bahnhofstrasse, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
   },
   {
     "name": "Hotel St. George",
@@ -2072,6 +2212,20 @@
     "geocode_display_name": "Hotelli Torni, 26, Yrjönkatu, Kamppi, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
   },
   {
+    "name": "hub.praga",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/hub-praga/",
+    "description": "Located in a historic tenement building in Warsaw’s Praga district, hub.praga is all about bringing different worlds together. The kitchen draws on flavours, cultures and techniques from near and far, creating a contemporary menu that balances elegance with a sense of freedom. Thoughtful design, attentive hospitality and the option of dining around a shared kitchen table make this a place where the experience feels as personal as the food. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-15.51.55.png",
+    "address": "",
+    "city": "",
+    "lat": 52.2511435,
+    "lon": 21.0360382,
+    "geocode_query": "hub.praga Poland",
+    "geocode_display_name": "Hub.Praga, Jagiellońska, Skaryszew, Stara Praga, Praga-Północ, Warszawa, województwo mazowieckie, 03-721, Polska"
+  },
+  {
     "name": "Humus x Hortense",
     "country": "Belgium",
     "category": "Restaurant",
@@ -2142,6 +2296,20 @@
     "geocode_display_name": "Instroom, 27, Beatrijslaan, Linkeroever, Antwerpen, Vlaanderen, 2050, België / Belgique / Belgien"
   },
   {
+    "name": "Inver",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/iver/",
+    "description": "What if a restaurant’s greatest resource was everything growing, swimming and living within reach of its doorstep? On the shores of Loch Fyne, the landscape is not simply a backdrop but an active part of the kitchen. Seafood from the loch, wild ingredients from surrounding forests and produce from neighbouring growers shape a menu deeply connected to Argyll. Fermentation, preservation and forgotten Scottish food traditions add another dimension, revealing a kitchen interested in both the future and the past of its local food culture. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/CALEXANDER-BAXTER_Inver_Oct-2386-Copy.jpg",
+    "address": "",
+    "city": "",
+    "lat": 57.8199223,
+    "lon": -3.9176479,
+    "geocode_query": "Inver Scotland",
+    "geocode_display_name": "Inver, Highland, Alba / Scotland, IV20 1RY, United Kingdom"
+  },
+  {
     "name": "Iszkor",
     "country": "Hungary",
     "category": "Restaurant",
@@ -2192,8 +2360,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/02/Skarmavbild-2026-09-16-kl.-11.32.41-765x1024.png",
     "address": "",
     "city": "",
-    "lat": 52.615587,
-    "lon": 6.9728177,
+    "lat": 52.6179977,
+    "lon": 6.9797177,
     "geocode_query": "Julius Ernst Germany",
     "geocode_display_name": "Ernst-Julius-Straße, Alexisdorf, Neugnadenfeld, Ringe, Samtgemeinde Emlichheim, Landkreis Grafschaft Bentheim, Niedersachsen, 49824, Deutschland"
   },
@@ -2276,10 +2444,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2024/12/67e5bc7c4cc860604b2018ac_Kontrast_060225_0143.jpeg",
     "address": "",
     "city": "",
-    "lat": 59.9229058,
-    "lon": 10.7512391,
+    "lat": 59.922974,
+    "lon": 10.751106,
     "geocode_query": "Kontrast Norway",
-    "geocode_display_name": "Restaurant Kontrast, Maridalsveien, Fredensborg, Grünerløkka, Oslo, 0178, Norge"
+    "geocode_display_name": "NH Kontrast, Maridalsveien, Fredensborg, Grünerløkka, Oslo, 0178, Norge"
   },
   {
     "name": "Korek",
@@ -2290,8 +2458,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Skarmavbild-2026-10-09-kl.-08.43.56-760x1024.png",
     "address": "",
     "city": "",
-    "lat": 50.1054681,
-    "lon": 14.3593556,
+    "lat": 50.1061223,
+    "lon": 14.3607212,
     "geocode_query": "Korek Czech Republic",
     "geocode_display_name": "Korek, V Šáreckém údolí, Jenerálka, Praha 6, obvod Praha 6, Praha, 162 00, Česko"
   },
@@ -2660,6 +2828,20 @@
     "geocode_display_name": "Restaurant Lutum, 15, Markt, Binnenstad, Wijk bij Duurstede, Utrecht, Nederland, 3961 BC, Nederland"
   },
   {
+    "name": "Lyla",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/lyla/",
+    "description": "The sea offers extraordinary abundance, but also demands careful choices. Here, Scottish fish and shellfish take centre stage, with an emphasis on line-caught fish, responsibly sourced shellfish and relationships with local foragers and growers. Working with the best ingredients available, rather than relying on a fixed repertoire, allows the kitchen to follow the changing character of the seasons. An ambitious dining experience that raises an important question: how can luxury and respect for natural resources coexist? 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-09.54.26.png",
+    "address": "",
+    "city": "",
+    "lat": 55.9568023,
+    "lon": -3.1806669,
+    "geocode_query": "Lyla Scotland",
+    "geocode_display_name": "Lyla, 3, Royal Terrace, Greenside, Broughton, New Town/Broughton, City of Edinburgh, Alba / Scotland, EH7 5AB, United Kingdom"
+  },
+  {
     "name": "Lysebu",
     "country": "Norway",
     "category": "Hotel",
@@ -3024,6 +3206,20 @@
     "geocode_display_name": "Mosaic House Design Hotel, 4, Odborů, Vyšehrad, obvod Praha 2, Praha, 120 00, Česko"
   },
   {
+    "name": "Moss",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/moss/",
+    "description": "The distance between farm and restaurant can be measured in more than miles. With a direct connection to an organic family farm in Angus, the kitchen has an unusually close relationship with the origins of its ingredients. Scottish produce defines both food and drinks, creating a dining experience shaped by agriculture, seasonality and a strong sense of place. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/6f48cc_78feb329a82b45efa346cfc9495fd6d5mv2.jpg",
+    "address": "",
+    "city": "",
+    "lat": 56.7484766,
+    "lon": -5.7961312,
+    "geocode_query": "Moss Scotland",
+    "geocode_display_name": "Moss, Acharacle, Highland, Alba / Scotland, PH36 4JU, United Kingdom"
+  },
+  {
     "name": "Màloma",
     "country": "Belgium",
     "category": "Restaurant",
@@ -3036,6 +3232,20 @@
     "lon": null,
     "geocode_query": null,
     "geocode_display_name": null
+  },
+  {
+    "name": "Nat Bistro",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/nat-bistro/",
+    "description": "Natural wine and inventive bistro cooking find their perfect match at Nat. Inspired by the relaxed spirit of modern French bistros, the restaurant brings together a creative kitchen, a carefully selected wine list and genuine hospitality. Chef Ida Malec approaches ingredients with curiosity and confidence, creating dishes that invite sharing and exploration. A refreshing address for those who believe that great food should always come with good energy. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/DSC07830.jpg",
+    "address": "",
+    "city": "",
+    "lat": 50.0492839,
+    "lon": 19.943229,
+    "geocode_query": "Nat Bistro Poland",
+    "geocode_display_name": "Nat Bistro, 34, Krakowska, Kazimierz, Stare Miasto, Kraków, województwo małopolskie, 31-062, Polska"
   },
   {
     "name": "Nathan",
@@ -3150,6 +3360,34 @@
     "geocode_display_name": "Neue Taverne, 8, Glockengasse, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
   },
   {
+    "name": "Nira Caledonia",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/nira-caledonia/",
+    "description": "A city break can also be an introduction to the food culture of a country. At Blackwoods, the restaurant within this Georgian townhouse hotel, Scottish farms, fisheries and pastures provide the foundation for the menu. Ingredients are selected for their provenance and seasonality, bringing regional flavours into a contemporary setting. A reminder that a hotel restaurant can be a showcase for its surrounding food landscape rather than a world apart from it. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/@mooncakepictures-868.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.9567336,
+    "lon": -3.2071902,
+    "geocode_query": "Nira Caledonia Scotland",
+    "geocode_display_name": "Nira Caledonia, 6-8-10, Gloucester Place, Silvermills, New Town/Broughton, City of Edinburgh, Alba / Scotland, EH3 6EF, United Kingdom"
+  },
+  {
+    "name": "No. 11 Boutique Hotel & Brasserie",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/no-11-brasserie-boutique-hotel/",
+    "description": "Behind the Georgian façade of this small family-run hotel lies a brasserie with a distinctly Scottish outlook. Its menus celebrate seasonal produce and ingredients from artisan suppliers, with much of the cooking made in-house. There is something appealing about this intimate scale: fewer rooms, a small dining room and the opportunity to create a closer relationship between the people who cook, serve and stay. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/phoca_thumb_l_20220426_123541.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.9443618,
+    "lon": -3.201004,
+    "geocode_query": "Boutique Hotel Scotland",
+    "geocode_display_name": "Leonardo Boutique Hotel Edinburgh City, 79, Lauriston Place, Lauriston, Tollcross, City of Edinburgh, Alba / Scotland, EH3 9HZ, United Kingdom"
+  },
+  {
     "name": "Nokka",
     "country": "Finland",
     "category": "Restaurant",
@@ -3231,7 +3469,7 @@
     "lat": 52.0964839,
     "lon": 5.1476077,
     "geocode_query": "Op Oost Netherlands",
-    "geocode_display_name": "Fort de Bilt, Waterlinieweg, Rijnsweerd, Wilhelminapark, Rijnsweerd, Oost, Utrecht, Nederland, 3584 BG, Nederland"
+    "geocode_display_name": "Fort de Bilt, Biltsestraatweg ventweg, Rijnsweerd, Wilhelminapark, Rijnsweerd, Oost, Utrecht, Nederland, 3584 BE, Nederland"
   },
   {
     "name": "Osloslo",
@@ -3312,8 +3550,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Skarmavbild-2026-10-21-kl.-14.39.26-881x1024.png",
     "address": "",
     "city": "",
-    "lat": 48.8633016,
-    "lon": 2.3566354,
+    "lat": 48.8631928,
+    "lon": 2.3566053,
     "geocode_query": "Parcelles France",
     "geocode_display_name": "Parcelles, Rue Chapon, Quartier Sainte-Avoye, Paris 3e Arrondissement, Paris, Île-de-France, France métropolitaine, 75003, France"
   },
@@ -3399,7 +3637,7 @@
     "lat": 37.9904466,
     "lon": 23.7271959,
     "geocode_query": "Pharao Greece",
-    "geocode_display_name": "Φαραώ, 33, Ηπείρου, Πλατεία Βάθης, 1η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακή Ενότητα Κεντρικού Τομέα Αθηνών, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 104 33, Ελλάς"
+    "geocode_display_name": "Φαραώ, Ηπείρου, Πλατεία Βάθης, 1η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακή Ενότητα Κεντρικού Τομέα Αθηνών, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 104 33, Ελλάς"
   },
   {
     "name": "Piedra",
@@ -3414,6 +3652,20 @@
     "lon": -1.5238668,
     "geocode_query": "Piedra Spain",
     "geocode_display_name": "Piedra, Albarracín, Sierra de Albarracín, Teruel, Aragón, España"
+  },
+  {
+    "name": "Pijalni wino&bistro",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/pijalni-wino-bistro/",
+    "description": "What started as a tiny wine bar has grown into a lively bistro where good bottles and good cooking go hand in hand. Pijalni brings together natural wines, seasonal ingredients and a kitchen inspired by French classics, Mediterranean flavours and Polish traditions. Expect generous plates, creative combinations and an atmosphere that encourages one more glass, one more dish and a night that stretches a little longer. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-15.13.24.png",
+    "address": "",
+    "city": "",
+    "lat": 51.1115392,
+    "lon": 17.0562224,
+    "geocode_query": "Pijalni Poland",
+    "geocode_display_name": "Pijalni, 42/1U, Michała Wrocławczyka, Manhattan, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-380, Polska"
   },
   {
     "name": "PLANO",
@@ -3788,10 +4040,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/09/DSC_2625.jpg",
     "address": "",
     "city": "",
-    "lat": 47.5003472,
-    "lon": 19.0503576,
+    "lat": 47.490378,
+    "lon": 19.0591724,
     "geocode_query": "Salt Hungary",
-    "geocode_display_name": "Salt, 9, Zrínyi utca, Lipótváros, V. kerület, Budapest, 1051, Magyarország"
+    "geocode_display_name": "Salt, 4, Királyi Pál utca, Pest, Belváros, V. kerület, Budapest, 1053, Magyarország"
   },
   {
     "name": "Santa Barbara Eco-Beach Resort",
@@ -3920,6 +4172,20 @@
     "geocode_display_name": null
   },
   {
+    "name": "Skua",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/skua/",
+    "description": "What the season gives, the kitchen works with. A concise menu, local suppliers and foraged ingredients create a restaurant that is comfortable with change. Even the drinks extend this thinking, with house-made ferments and preserved ingredients bringing more of Scotland’s natural larder into the glass. A small-scale approach with plenty of imagination. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-14.27.18-844x1024.png",
+    "address": "",
+    "city": "",
+    "lat": 56.0455797,
+    "lon": -3.3428518,
+    "geocode_query": "Skua Scotland",
+    "geocode_display_name": "Skua Drive, Dalgety Bay & Hillend, Dalgety Bay, Fife, Alba / Scotland, KY11 9GZ, United Kingdom"
+  },
+  {
     "name": "Smalhans",
     "country": "Norway",
     "category": "Restaurant",
@@ -3962,6 +4228,20 @@
     "geocode_display_name": "Liesikatu, Itämelaniemi, Melaniemi, Vaasa, Vaasan seutukunta, Österbotten, Manner-Suomi, 65320, Suomi / Finland"
   },
   {
+    "name": "SPOT.",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/spot/",
+    "description": "Housed in a former industrial building with a leafy garden, SPOT. has become a much-loved meeting place for food and wine enthusiasts in Poznań. The kitchen combines seasonal Polish produce with international influences, turning familiar ingredients into inventive yet approachable dishes. An impressive selection of Polish and European wines adds another dimension, while the relaxed atmosphere makes it equally appealing for a long lunch, dinner or simply a glass in the garden. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-16.00.54.png",
+    "address": "",
+    "city": "",
+    "lat": 52.388948,
+    "lon": 16.924317,
+    "geocode_query": "SPOT. Poland",
+    "geocode_display_name": "SPOT., 87, Dolna Wilda, Łęgi Dębińskie, Wilda, Poznań, województwo wielkopolskie, 61-501, Polska"
+  },
+  {
     "name": "Srnky",
     "country": "Czech Republic",
     "category": "Restaurant",
@@ -3974,6 +4254,20 @@
     "lon": 14.4310606,
     "geocode_query": "Srnky Czech Republic",
     "geocode_display_name": "Srnky, Milevská, Pankrác, Praha 4, obvod Praha 4, Praha, 140 63, Česko"
+  },
+  {
+    "name": "St Columba Hotel",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/st-columba-hotel/",
+    "description": "On an island where every delivery has a journey, growing food close to home makes particular sense. The hotel’s organic garden, certified by the Soil Association since 2008, supplies seasonal vegetables, herbs, fruit, flowers and honey. Seaweed gathered locally is returned to the soil as fertiliser, while seafood can travel from the nearby pier to the kitchen in minutes. A beautiful example of island resource fulness and a genuine connection to place. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-15.18.22-1021x1024.png",
+    "address": "",
+    "city": "",
+    "lat": 56.3335776,
+    "lon": -6.3934511,
+    "geocode_query": "St Columba Hotel Scotland",
+    "geocode_display_name": "St Columba Hotel, C50, Clachanach, Baile Mòr, Argyll and Bute, Alba / Scotland, PA76 6SL, United Kingdom"
   },
   {
     "name": "Stallen",
@@ -4075,20 +4369,6 @@
   },
   {
     "name": "Tati",
-    "country": "Hungary",
-    "category": "Restaurant",
-    "url": "https://360eatguide.com/restaurants/tati/",
-    "description": "From family farm to city table, TATI brings the flavours of the Hungarian countryside into contemporary focus. Seasonal produce and culinary tradition meet in dishes that feel familiar yet freshly imagined. Rooted in the land and its producers, the kitchen celebrates the character of Hungarian ingredients while giving them a distinctly modern voice. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
-    "image": "https://360eatguide.com/wp-content/uploads/2026/09/Skarmavbild-2026-09-24-kl.-11.40.34.png",
-    "address": "",
-    "city": "",
-    "lat": 47.4981214,
-    "lon": 19.0691053,
-    "geocode_query": "Tati Hungary",
-    "geocode_display_name": "TATI, Dohány utca, Erzsébetváros, VII. kerület, Budapest, 1072, Magyarország"
-  },
-  {
-    "name": "Tati",
     "country": "Portugal",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/tati-2/",
@@ -4100,6 +4380,20 @@
     "lon": -9.1294693,
     "geocode_query": "Tati Portugal",
     "geocode_display_name": "Tati, 20B, Rua Carrilho Videira, Penha de França, Lisboa, 1170-079, Portugal"
+  },
+  {
+    "name": "Tati",
+    "country": "Hungary",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/tati/",
+    "description": "From family farm to city table, TATI brings the flavours of the Hungarian countryside into contemporary focus. Seasonal produce and culinary tradition meet in dishes that feel familiar yet freshly imagined. Rooted in the land and its producers, the kitchen celebrates the character of Hungarian ingredients while giving them a distinctly modern voice. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/09/Skarmavbild-2026-09-24-kl.-11.40.34.png",
+    "address": "",
+    "city": "",
+    "lat": 47.4981214,
+    "lon": 19.0691053,
+    "geocode_query": "Tati Hungary",
+    "geocode_display_name": "TATI, Dohány utca, Erzsébetváros, VII. kerület, Budapest, 1072, Magyarország"
   },
   {
     "name": "Teller",
@@ -4114,6 +4408,20 @@
     "lon": 24.9280112,
     "geocode_query": "Teller Finland",
     "geocode_display_name": "Teller, 71, Fredrikinkatu, Leppäsuo, Etu-Töölö, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+  },
+  {
+    "name": "Ten Hill Place Hotel",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/ten-hill-place-hotel/",
+    "description": "A hotel can have a purpose beyond hospitality. Owned by the Royal College of Surgeons of Edinburgh, profits from Ten Hill Place support surgical education and better patient care around the world. Its environmental work includes renewable Scottish electricity, seasonal menus and locally sourced food. An interesting example of how a city hotel can connect its everyday operations to a wider social mission. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/sq-snug-med-092.jpeg",
+    "address": "",
+    "city": "",
+    "lat": 55.9463681,
+    "lon": -3.1836097,
+    "geocode_query": "Ten Hill Place Hotel Scotland",
+    "geocode_display_name": "Ten Hill Place, 10, Hill Place, Pleasance, Southside, City of Edinburgh, Alba / Scotland, EH8 9DS, United Kingdom"
   },
   {
     "name": "The Artisan",
@@ -4144,6 +4452,20 @@
     "geocode_display_name": "The Central House, 302, Carrer de Còrsega, la Dreta de l'Eixample, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalunya, 08008, España"
   },
   {
+    "name": "The Clarence",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-clarence/",
+    "description": "There is value in being a place people return to every week. With its neighbourhood spirit and approachable cooking, The Clarence puts everyday hospitality first. Seasonal ingredients and familiar dishes create a menu that feels generous rather than complicated. A reminder that a good food culture is also built around community, accessibility and places that make people feel at home. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/0O1A7107.jpg.webp",
+    "address": "",
+    "city": "",
+    "lat": 55.8762478,
+    "lon": -4.3061485,
+    "geocode_query": "The Clarence Scotland",
+    "geocode_display_name": "The Clarence, 168, Hyndland Road, Partickhill, Partick, Glasgow, Glasgow City, Alba / Scotland, G12 9HZ, United Kingdom"
+  },
+  {
     "name": "The Dean",
     "country": "Germany",
     "category": "Hotel",
@@ -4156,6 +4478,20 @@
     "lon": 11.5405756,
     "geocode_query": "The Dean Germany",
     "geocode_display_name": "The Dean Munich, Autograph Collection, 68, Landsberger Straße, Theresienhöhe, Westend, Schwanthalerhöhe, München, Bayern, 80339, Deutschland"
+  },
+  {
+    "name": "The Eatery",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-eatery/",
+    "description": "Polish cuisine takes on a fresh, contemporary identity at The Eatery. Rooted in regional traditions but never stuck in the past, the kitchen gives familiar flavours a new lease of life through seasonal ingredients and skilful cooking. Add a thoughtful wine selection, a stylish urban setting and an easy-going atmosphere, and you have a place that makes Polish food feel both relevant and irresistible. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-14.34.19.png",
+    "address": "",
+    "city": "",
+    "lat": 52.2223502,
+    "lon": 21.0143295,
+    "geocode_query": "The Eatery Poland",
+    "geocode_display_name": "The Eatery, 49A, Koszykowa, Koszyki, Śródmieście Południowe, Śródmieście, Warszawa, województwo mazowieckie, 00-659, Polska"
   },
   {
     "name": "The Folks Hotel",
@@ -4194,8 +4530,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/09/Skarmavbild-2026-09-22-kl.-15.41.49.png",
     "address": "",
     "city": "",
-    "lat": 40.4142787,
-    "lon": -3.7070796,
+    "lat": 40.4145221,
+    "lon": -3.7069829,
     "geocode_query": "The Hat Spain",
     "geocode_display_name": "The Hat, 9, Calle Imperial, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de Madrid, 28012, España"
   },
@@ -4214,6 +4550,20 @@
     "geocode_display_name": "The Hearts Hotel, Unter den Buchen, Villenviertel, Braunlage, Landkreis Goslar, Niedersachsen, 38700, Deutschland"
   },
   {
+    "name": "The Little Chartroom",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-little-chartroom/",
+    "description": "Cooking with the seasons is not just about celebrating what is available, but accepting what isn’t. At this Edinburgh restaurant, Scottish produce, carefully chosen suppliers and a constantly evolving menu shape a contemporary expression of local food culture. There is a refreshing curiosity in the cooking, where ingredients are allowed to lead rather than follow a fixed idea. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/LCRApril2022@ameliaclaudia-73_websize.jpg.webp",
+    "address": "",
+    "city": "",
+    "lat": 55.9725778,
+    "lon": -3.1759624,
+    "geocode_query": "The Little Chartroom Scotland",
+    "geocode_display_name": "The Little Chartroom, 14, Bonnington Road, Redbraes, Bonnington, Leith Harbour & Newhaven, City of Edinburgh, Alba / Scotland, EH6 5JD, United Kingdom"
+  },
+  {
     "name": "The Loft House",
     "country": "Spain",
     "category": "Hotel",
@@ -4226,6 +4576,48 @@
     "lon": -3.7005712,
     "geocode_query": "The Loft House Spain",
     "geocode_display_name": "The Loft House, Calle de la Esperanza, Lavapiés, Embajadores, Centro, Madrid, Comunidad de Madrid, 28012, España"
+  },
+  {
+    "name": "The Lovat Hotel & Restaurant",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/the-lovat-hotel-restaurant/",
+    "description": "What does it mean to be a custodian of a landscape? For the family behind The Lovat, it begins with a biomass boiler installed back in 2006 and continues through a kitchen shaped by Highland seasons, local farmers, foragers and the hotel’s own garden. At Station Road, preservation and fermentation help make the most of each harvest. Here, caring for a place is less a statement than a way of doing business. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/heather-honey-meadowsweet-blueberry.jpg",
+    "address": "",
+    "city": "",
+    "lat": 57.1437928,
+    "lon": -4.6823433,
+    "geocode_query": "The Lovat Scotland",
+    "geocode_display_name": "The Lovat, Station Road, Blairconard, Fort Augustus, Highland, Alba / Scotland, PH32 4DU, United Kingdom"
+  },
+  {
+    "name": "The Palmerston",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-palmerston/",
+    "description": "Nothing is wasted simply because it is less fashionable. Whole-animal butchery, close relationships with farmers and an in-house bakery form the backbone of this Edinburgh neighbourhood restaurant. Its approach is grounded in practical knowledge and respect for ingredients, rather than grand gestures. Honest cooking with an understanding of what it takes to bring good food to the table. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/PALMY061.jpg.webp",
+    "address": "",
+    "city": "",
+    "lat": 55.9472652,
+    "lon": -3.2151071,
+    "geocode_query": "The Palmerston Scotland",
+    "geocode_display_name": "The Palmerston, 1, Palmerston Place, Haymarket, West End, City of Edinburgh, Alba / Scotland, EH12 5AF, United Kingdom"
+  },
+  {
+    "name": "The Pierhouse",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/the-pier-house-hotel/",
+    "description": "With the sea just outside the window, there is little reason to look far for inspiration. The Pierhouse builds its food identity around Scottish seafood and produce from nearby fishermen and farmers. Its kitchen cures and butchers ingredients in-house, bakes its own bread and makes preserves, keeping more of the work close to home. A small coastal hotel where the relationship between landscape, supplier and kitchen feels tangible. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/IW1A2129-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 56.5530781,
+    "lon": -5.4141353,
+    "geocode_query": "The Pierhouse Scotland",
+    "geocode_display_name": "The Pierhouse, C27, Ardtur, Port Appin, Argyll and Bute, Alba / Scotland, PA38 4DE, United Kingdom"
   },
   {
     "name": "The Rooster",
@@ -4278,8 +4670,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/11/thon_hotel_lofoten_fasade.webp",
     "address": "",
     "city": "",
-    "lat": 68.2316441,
-    "lon": 14.5654262,
+    "lat": 68.2318228,
+    "lon": 14.5654366,
     "geocode_query": "Thon Hotel Lofoten Norway",
     "geocode_display_name": "Thon Hotel Lofoten, Torget, Svolvær, Vågan, Nordland, 8300, Norge"
   },
@@ -4298,6 +4690,20 @@
     "geocode_display_name": "Tian Bistro, 4, Schrankgasse, Sankt Ulrich, Spittelberg, Katastralgemeinde Neubau, Neubau, Wien, 1070, Österreich"
   },
   {
+    "name": "Timberyard",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/timberyard/",
+    "description": "What if a restaurant’s greatest luxury was knowing exactly where its ingredients come from? Family-run Timberyard has built its identity around Scotland’s natural larder, working closely with small organic farms, fishermen, growers and foragers. Wild meat, seasonal vegetables and a remarkable commitment to preservation shape a kitchen where fermentation, pickling and nose-to-tail cooking are part of everyday practice. Even the drinks tell a story of place, with foraged ingredients finding their way into homemade juices and cordials. A thoughtful expression of modern Scottish cooking, rooted in a desire to leave a lighter footprint. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/MG_4691-1024x1536-1.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.9463549,
+    "lon": -3.2017288,
+    "geocode_query": "Timberyard Scotland",
+    "geocode_display_name": "Timberyard, 10, Lady Lawson Street, Lauriston, Tollcross, City of Edinburgh, Alba / Scotland, EH3 9DS, United Kingdom"
+  },
+  {
     "name": "Trasti & Trine",
     "country": "Norway",
     "category": "Hotel",
@@ -4310,6 +4716,20 @@
     "lon": 23.2506162,
     "geocode_query": "Trasti & Trine Norway",
     "geocode_display_name": "Trasti & Trine Stengelsengården, Gargiaveien, Alta, Finnmark, 9518, Norge"
+  },
+  {
+    "name": "TU.REStAURANT",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/tu-restaurant/",
+    "description": "Set in a beautifully transformed historic military building, TU.REStAURANT makes a strong impression before the first dish even arrives. Inside, contemporary European cooking meets a generous spirit of sharing, with small and larger plates designed to bring people together. A striking wine wall, inviting communal table and warm hospitality complete the picture. This is modern dining with a relaxed attitude and plenty of reasons to return. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-15.29.22.png",
+    "address": "",
+    "city": "",
+    "lat": 52.4030585,
+    "lon": 16.8941255,
+    "geocode_query": "TU.REStAURANT Poland",
+    "geocode_display_name": "TU. REStAURANT, 34a, Grunwaldzka, Łazarz, Poznań, województwo wielkopolskie, 60-786, Polska"
   },
   {
     "name": "U Kalendů",
@@ -4340,6 +4760,20 @@
     "geocode_display_name": "Under, Bålyveien, Båly, Spangereid, Lindesnes, Agder, 4521, Norge"
   },
   {
+    "name": "Under the Table",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/under-the-table/",
+    "description": "There is something reassuring about a restaurant that takes its inspiration from the everyday pleasures of European bistros and osterias. Here, the focus is on ingredients, good suppliers and food that feels generous rather than complicated. The menu evolves with the seasons and the availability of produce from a close network of growers and foragers. A reminder that thoughtful sourcing does not have to be accompanied by elaborate storytelling; sometimes the most meaningful gesture is simply knowing who grew what is on your plate. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-23-kl.-10.06.27-693x1024.png",
+    "address": "",
+    "city": "",
+    "lat": 55.4763495,
+    "lon": -2.9934018,
+    "geocode_query": "Under the Scotland",
+    "geocode_display_name": "Dodhead Under Hill, Scottish Borders, Alba / Scotland, TD7 5JP, United Kingdom"
+  },
+  {
     "name": "Union Øye",
     "country": "Norway",
     "category": "Hotel",
@@ -4348,8 +4782,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/11/124306f1cf55c93c9351a98a26008f333ed7b8f1-5036x3357-1-scaled.webp",
     "address": "",
     "city": "",
-    "lat": 62.1931115,
-    "lon": 6.6596645,
+    "lat": 62.1926612,
+    "lon": 6.6601181,
     "geocode_query": "Union Øye Norway",
     "geocode_display_name": "Hotel Union Øye, Norangdal, Øye, Ørsta, Møre og Romsdal, 6196, Norge"
   },
@@ -4379,7 +4813,7 @@
     "lat": 45.6528737,
     "lon": 0.1500586,
     "geocode_query": "Vaisseau France",
-    "geocode_display_name": "Cité Internationale de la Bande Dessinée et de l’Image, Avenue de Cognac, Saint-Cybard, Angoulême, Charente, Nouvelle-Aquitaine, France métropolitaine, 16000, France"
+    "geocode_display_name": "Cité Internationale de la Bande Dessinée et de l’Image, Jardin Vert, Saint-Cybard, Angoulême, Charente, Nouvelle-Aquitaine, France métropolitaine, 16000, France"
   },
   {
     "name": "Valbella Resort",
@@ -4450,6 +4884,20 @@
     "lon": null,
     "geocode_query": null,
     "geocode_display_name": null
+  },
+  {
+    "name": "Vera",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/vera/",
+    "description": "Good food doesn’t need a dress code. This Glasgow neighbourhood restaurant takes a relaxed approach to seasonal cooking, with familiar dishes and quality ingredients at its heart. Its appeal lies in making thoughtful food part of everyday life, rather than turning every meal into an occasion. A small but important contribution to a more accessible food culture. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Screenshot2026-09-08at07.35.18.png-678x1024.webp",
+    "address": "",
+    "city": "",
+    "lat": 55.93321,
+    "lon": -3.210331,
+    "geocode_query": "Vera Scotland",
+    "geocode_display_name": "Cafe Vera, 26, Morningside Road, Church Hill, Morningside, City of Edinburgh, Alba / Scotland, EH10 4DA, United Kingdom"
   },
   {
     "name": "Vereda",
@@ -4564,6 +5012,20 @@
     "geocode_display_name": "Vargata brygga, Vårdö, Ålands skärgård, Åland, 22550, Suomi / Finland"
   },
   {
+    "name": "Wandal",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/wandal/",
+    "description": "Polish culinary heritage gets a rebellious makeover at WANDAL. Here, tradition is not something to preserve behind glass, but a living source of inspiration, full of bold flavours and unexpected twists. Chef Adrian Bęben brings a playful edge to familiar ingredients, while Master Sommelier Piotr Pietras has assembled a compelling wine list with a strong regional focus. A spirited celebration of Polish food, wine and joie de vivre. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/WANDAL0033-4.jpg",
+    "address": "",
+    "city": "",
+    "lat": 52.2299561,
+    "lon": 20.9894022,
+    "geocode_query": "Wandal Poland",
+    "geocode_display_name": "Wandal, 97, Pańska, Towarowa22, Mirów, Wola, Warszawa, województwo mazowieckie, 00-837, Polska"
+  },
+  {
     "name": "We Boutique Hotel",
     "country": "Spain",
     "category": "Hotel",
@@ -4617,7 +5079,7 @@
     "lat": 51.1124253,
     "lon": 2.6633766,
     "geocode_query": "Willem Hiele Belgium",
-    "geocode_display_name": "Willem Hiele, 138, Pylyserlaan, Westhinder, Koksijde, Veurne, West-Vlaanderen, Vlaanderen, 8670, België / Belgique / Belgien"
+    "geocode_display_name": "Willem Hiele, Pylyserlaan, Westhinder, Koksijde, Veurne, West-Vlaanderen, Vlaanderen, 8670, België / Belgique / Belgien"
   },
   {
     "name": "Wilmina",

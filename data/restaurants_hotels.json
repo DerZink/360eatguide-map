@@ -84,6 +84,12 @@
     "url": "https://360eatguide.com/restaurants/august/"
   },
   {
+    "name": "BABA",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/baba/"
+  },
+  {
     "name": "Bader Hotel",
     "country": "Germany",
     "category": "Hotel",
@@ -204,6 +210,12 @@
     "url": "https://360eatguide.com/restaurants/bruder/"
   },
   {
+    "name": "BRUT Bistro",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/brut-bistro/"
+  },
+  {
     "name": "Brutes",
     "country": "Belgium",
     "category": "",
@@ -270,6 +282,12 @@
     "url": "https://360eatguide.com/restaurants/caro-hotel/"
   },
   {
+    "name": "Celentano’s",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/celentanos/"
+  },
+  {
     "name": "Celler Tonet",
     "country": "Spain",
     "category": "Restaurant",
@@ -322,6 +340,12 @@
     "country": "Portugal",
     "category": "Hotel",
     "url": "https://360eatguide.com/restaurants/convento-do-espinheiro/"
+  },
+  {
+    "name": "Crabshakk",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/crabshakk/"
   },
   {
     "name": "Culinarium Alpinum",
@@ -426,10 +450,34 @@
     "url": "https://360eatguide.com/restaurants/el-ventador/"
   },
   {
+    "name": "Eleanore",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/eleanore/"
+  },
+  {
+    "name": "Eleven Fifty Five",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/eleven-fifty-five/"
+  },
+  {
+    "name": "Eliksir",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/eliksir/"
+  },
+  {
     "name": "Encanto",
     "country": "Portugal",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/encanto/"
+  },
+  {
+    "name": "Epoka",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/epoka/"
   },
   {
     "name": "EquiTable",
@@ -478,6 +526,12 @@
     "country": "Portugal",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/faz-frio/"
+  },
+  {
+    "name": "Fin & Grape",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/fin-grape/"
   },
   {
     "name": "Fishølogy",
@@ -622,6 +676,12 @@
     "country": "Norway",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/hermetikken/"
+  },
+  {
+    "name": "Heron",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/heron-2/"
   },
   {
     "name": "Heunisch & Erben",
@@ -888,6 +948,12 @@
     "url": "https://360eatguide.com/restaurants/hotell-stallbacken/"
   },
   {
+    "name": "hub.praga",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/hub-praga/"
+  },
+  {
     "name": "Humus x Hortense",
     "country": "Belgium",
     "category": "Restaurant",
@@ -916,6 +982,12 @@
     "country": "Belgium",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/instroom/"
+  },
+  {
+    "name": "Inver",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/iver/"
   },
   {
     "name": "Iszkor",
@@ -1140,6 +1212,12 @@
     "url": "https://360eatguide.com/restaurants/lutum/"
   },
   {
+    "name": "Lyla",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/lyla/"
+  },
+  {
     "name": "Lysebu",
     "country": "Norway",
     "category": "Hotel",
@@ -1296,10 +1374,22 @@
     "url": "https://360eatguide.com/restaurants/mosaic-house/"
   },
   {
+    "name": "Moss",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/moss/"
+  },
+  {
     "name": "Màloma",
     "country": "Belgium",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/maloma-restaurant-rixensart/"
+  },
+  {
+    "name": "Nat Bistro",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/nat-bistro/"
   },
   {
     "name": "Nathan",
@@ -1348,6 +1438,18 @@
     "country": "Switzerland",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/restaurants-switzerland-neue-taverne/"
+  },
+  {
+    "name": "Nira Caledonia",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/nira-caledonia/"
+  },
+  {
+    "name": "No. 11 Boutique Hotel & Brasserie",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/no-11-brasserie-boutique-hotel/"
   },
   {
     "name": "Nokka",
@@ -1462,6 +1564,12 @@
     "country": "Spain",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/piedra/"
+  },
+  {
+    "name": "Pijalni wino&bistro",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/pijalni-wino-bistro/"
   },
   {
     "name": "PLANO",
@@ -1680,6 +1788,12 @@
     "url": "https://360eatguide.com/restaurants/restaurants-skabo-skadir-skabu-fjellhotell/"
   },
   {
+    "name": "Skua",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/skua/"
+  },
+  {
     "name": "Smalhans",
     "country": "Norway",
     "category": "Restaurant",
@@ -1698,10 +1812,22 @@
     "url": "https://360eatguide.com/restaurants/restaurants-helsinki-spis/"
   },
   {
+    "name": "SPOT.",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/spot/"
+  },
+  {
     "name": "Srnky",
     "country": "Czech Republic",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/srnky/"
+  },
+  {
+    "name": "St Columba Hotel",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/st-columba-hotel/"
   },
   {
     "name": "Stallen",
@@ -1747,21 +1873,27 @@
   },
   {
     "name": "Tati",
-    "country": "Hungary",
-    "category": "Restaurant",
-    "url": "https://360eatguide.com/restaurants/tati/"
-  },
-  {
-    "name": "Tati",
     "country": "Portugal",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/tati-2/"
+  },
+  {
+    "name": "Tati",
+    "country": "Hungary",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/tati/"
   },
   {
     "name": "Teller",
     "country": "Finland",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/teller/"
+  },
+  {
+    "name": "Ten Hill Place Hotel",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/ten-hill-place-hotel/"
   },
   {
     "name": "The Artisan",
@@ -1776,10 +1908,22 @@
     "url": "https://360eatguide.com/restaurants/the-central-house-lavapies/"
   },
   {
+    "name": "The Clarence",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-clarence/"
+  },
+  {
     "name": "The Dean",
     "country": "Germany",
     "category": "Hotel",
     "url": "https://360eatguide.com/restaurants/the-dean/"
+  },
+  {
+    "name": "The Eatery",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-eatery/"
   },
   {
     "name": "The Folks Hotel",
@@ -1806,10 +1950,34 @@
     "url": "https://360eatguide.com/restaurants/the-hearts-hotel/"
   },
   {
+    "name": "The Little Chartroom",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-little-chartroom/"
+  },
+  {
     "name": "The Loft House",
     "country": "Spain",
     "category": "Hotel",
     "url": "https://360eatguide.com/restaurants/the-loft-house/"
+  },
+  {
+    "name": "The Lovat Hotel & Restaurant",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/the-lovat-hotel-restaurant/"
+  },
+  {
+    "name": "The Palmerston",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/the-palmerston/"
+  },
+  {
+    "name": "The Pierhouse",
+    "country": "Scotland",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/the-pier-house-hotel/"
   },
   {
     "name": "The Rooster",
@@ -1842,10 +2010,22 @@
     "url": "https://360eatguide.com/restaurants/tian-bistro/"
   },
   {
+    "name": "Timberyard",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/timberyard/"
+  },
+  {
     "name": "Trasti & Trine",
     "country": "Norway",
     "category": "Hotel",
     "url": "https://360eatguide.com/restaurants/trasti-trine/"
+  },
+  {
+    "name": "TU.REStAURANT",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/tu-restaurant/"
   },
   {
     "name": "U Kalendů",
@@ -1858,6 +2038,12 @@
     "country": "Norway",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/under/"
+  },
+  {
+    "name": "Under the Table",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/under-the-table/"
   },
   {
     "name": "Union Øye",
@@ -1908,6 +2094,12 @@
     "url": "https://360eatguide.com/restaurants/venn-canteen/"
   },
   {
+    "name": "Vera",
+    "country": "Scotland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/vera/"
+  },
+  {
     "name": "Vereda",
     "country": "Spain",
     "category": "Restaurant",
@@ -1954,6 +2146,12 @@
     "country": "Finland",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/restaurants-porvoo-var/"
+  },
+  {
+    "name": "Wandal",
+    "country": "Poland",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/wandal/"
   },
   {
     "name": "We Boutique Hotel",
