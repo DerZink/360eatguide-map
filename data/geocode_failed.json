@@ -20,6 +20,11 @@
     "url": "https://360eatguide.com/restaurants/gaptrast/"
   },
   {
+    "name": "Magny",
+    "country": "Denmark",
+    "url": "https://360eatguide.com/restaurants/magny/"
+  },
+  {
     "name": "Miiro Borneta",
     "country": "Spain",
     "url": "https://360eatguide.com/restaurants/miiro-borneta/"
@@ -48,6 +53,11 @@
     "name": "Skadir",
     "country": "Norway",
     "url": "https://360eatguide.com/restaurants/restaurants-skabo-skadir-skabu-fjellhotell/"
+  },
+  {
+    "name": "Treetop",
+    "country": "Denmark",
+    "url": "https://360eatguide.com/restaurants/treetop/"
   },
   {
     "name": "Venn Canteen",

@@ -28,6 +28,20 @@
     "geocode_display_name": "Inari, Pohjois-Lapin seutukunta, Lappi, Manner-Suomi, Suomi / Finland"
   },
   {
+    "name": "Admiral Hotel",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/admiral-hotel/",
+    "description": "Set by Copenhagen’s waterfront, Admiral Hotel combines maritime charm with contemporary gastronomy at aye aye. The restaurant celebrates open-fire cooking, fresh seafood and Mediterranean flavours. The hotel’s Nordic Swan Ecolabel certification reflects its commitment to responsible sourcing and reducing food waste. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/TowerSuite-header-1920x1280.jpg.webp",
+    "address": "",
+    "city": "",
+    "lat": 55.6819023,
+    "lon": 12.5938049,
+    "geocode_query": "Admiral Hotel Denmark",
+    "geocode_display_name": "Admiral, Larsens Plads, Frederiksstaden, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1253, Danmark"
+  },
+  {
     "name": "Aerde",
     "country": "Germany",
     "category": "Restaurant",
@@ -70,6 +84,20 @@
     "geocode_display_name": "Ακτή, Δημοτική Ενότητα Αγίου Κωνσταντίνου, Δήμος Καμένων Βούρλων, Περιφερειακή Ενότητα Φθιώτιδας, Περιφέρεια Στερεάς Ελλάδας, Αποκεντρωμένη Διοίκηση Θεσσαλίας - Στερεάς Ελλάδος, 350 06, Ελλάς"
   },
   {
+    "name": "Alimentum",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-aalborg-alimentum/",
+    "description": "Rooted in the landscape of North Jutland, Alimentum brings the farm remarkably close to the table. Its own farm, Lille Østergaard, supplies much of the kitchen’s produce, from vegetables and herbs to meat and honey. Nothing is taken at face value: fermentation, preservation and inventive use of every part of an ingredient add layers of flavour and character. The result is a thoughtful, deeply seasonal cuisine with a strong sense of identity. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/IMG_1147-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 57.04583,
+    "lon": 9.929339,
+    "geocode_query": "Alimentum Denmark",
+    "geocode_display_name": "Alimentum, Løkkegade, Kanalbyen, Havnefronten, Eternitten, Aalborg, Aalborg Kommune, Region Nordjylland, 9000, Danmark"
+  },
+  {
     "name": "Alkimista Kulináris Műhely",
     "country": "Hungary",
     "category": "Hotel",
@@ -92,10 +120,38 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Skarmavbild-2026-10-08-kl.-14.10.15-838x1024.png",
     "address": "",
     "city": "",
-    "lat": 50.0787626,
-    "lon": 14.646649,
+    "lat": 49.7033369,
+    "lon": 14.8978539,
     "geocode_query": "Alma Czech Republic",
-    "geocode_display_name": "Alma, 345, Starokolínská, Blatov, Újezd nad Lesy, Praha 21, obvod Praha 9, Praha, 190 16, Česko"
+    "geocode_display_name": "Alma, Lidická, Vlašim, okres Benešov, Středočeský kraj, 258 01, Česko"
+  },
+  {
+    "name": "Alouette",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-alouette/",
+    "description": "Chef Nick Curtin has refined the offering since Alouette moved into Kongens Have a couple of yearsago. The upgrade goes far beyond appearances: the work behind the scenes has also gone up a notch ortwo, with top-quality ingredients and almost nerdishly detailed discussions with (and about) suppliers. Alevel of nerdiness we truly appreciate! 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/Alouette-Photographer-Gamel-Lamb-Liver-Tart-1-Copyright-Alouette-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6831507,
+    "lon": 12.5813254,
+    "geocode_query": "Alouette Denmark",
+    "geocode_display_name": "Restaurant Alouette, Kronprinsessegade, Nyboder, Indre By, København, Københavns Kommune, Region Hovedstaden, 1306, Danmark"
+  },
+  {
+    "name": "Alsik Hotel & Spa",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/alsik-hotel-spa/",
+    "description": "Alsik brings South Jutland’s culinary heritage to life through two distinctive restaurants. Local ingredients, seasonal produce and skilled craftsmanship take centre stage, while Syttende offers an ambitious fine-dining experience. Green Key certification and a strong focus on reducing food waste complement its gastronomic vision. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Foto-Brunch-Spa-540x540-1.jpg",
+    "address": "",
+    "city": "",
+    "lat": 54.9145229,
+    "lon": 9.7830014,
+    "geocode_query": "Alsik Hotel & Spa Denmark",
+    "geocode_display_name": "Alsik Hotel & Spa, Nørre Havnegade, Byens Havn, Sønderborg, Sønderborg Kommune, Region Syddanmark, 6400, Danmark"
   },
   {
     "name": "Altstadt Vienna",
@@ -154,6 +210,34 @@
     "geocode_display_name": "Arakataka, Badstugata, Hausmannskvartalene, Hammersborg, St. Hanshaugen, Oslo, 0181, Norge"
   },
   {
+    "name": "Ark",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-ark/",
+    "description": "Plant-based dining takes on an entirely new dimension at ARK, where creativity, craftsmanship and a fearless approach to flavour challenge expectations. The seasonal tasting menu draws on local growers, foraged ingredients and an impressive repertoire of fermentation techniques. Even familiar ingredients are given unexpected roles and textures. With its relaxed atmosphere and thoughtful Danish design, ARK makes a compelling case for a new kind of Nordic gastronomy. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/Brioche_Credit_JulieChiron.jpg",
+    "address": "",
+    "city": "",
+    "lat": 35.4842474,
+    "lon": -91.5831913,
+    "geocode_query": "Ark Denmark",
+    "geocode_display_name": "Denmark, Jackson County, Arkansas, United States"
+  },
+  {
+    "name": "Aro",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/aro/",
+    "description": "Industrial bones, creative flair and a refreshingly unpretentious attitude set the scene at ARO, tucked away in a former machine factory in Odense. Here, the kitchen combines technical precision with a playful, ingredient-driven approach, allowing seasonal produce to take unexpected turns. The tasting menus are full of character, balancing bold flavours with elegant compositions. Fine dining without the fuss, where craftsmanship and genuine hospitality go hand in hand. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/Kammusling60.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.2631435,
+    "lon": 9.7457161,
+    "geocode_query": "Aro Denmark",
+    "geocode_display_name": "Årø, Årøsund, Haderslev Kommune, Region Syddanmark, Danmark"
+  },
+  {
     "name": "Arthotel Blaue Gans",
     "country": "Austria",
     "category": "Hotel",
@@ -193,7 +277,21 @@
     "lat": 51.2020729,
     "lon": 4.4222488,
     "geocode_query": "August Belgium",
-    "geocode_display_name": "August, 1, Albert Claudestraat, 't Groen Kwartier, Haringrode, Antwerpen, Vlaanderen, 2018, België / Belgique / Belgien"
+    "geocode_display_name": "August, Jules Bordetstraat, 't Groen Kwartier, Haringrode, Antwerpen, Vlaanderen, 2018, België / Belgique / Belgien"
+  },
+  {
+    "name": "Aure",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/aure/",
+    "description": "Behind the old timber beams of a former gunpowder house on Holmen, Aure creates a dining experience shaped by its close connection to nature. Chef Nicky Arentsen builds a personal, season-driven cuisine around the flavours of the sea, the earth and the forest. Ingredients are allowed to speak for themselves, yet unexpected combinations and precise technique bring an element of surprise. Intimate, understated and full of character, Aure offers a fresh perspective on Nordic fine dining. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/flower-wreath-overhead.webp",
+    "address": "",
+    "city": "",
+    "lat": 55.684237,
+    "lon": 12.6103582,
+    "geocode_query": "Aure Denmark",
+    "geocode_display_name": "Restaurant Aure, Krudtløbsvej, Margretheholm, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1439, Danmark"
   },
   {
     "name": "BABA",
@@ -208,6 +306,20 @@
     "lon": 21.58871,
     "geocode_query": "BABA Poland",
     "geocode_display_name": "Baba, gmina Łyse, powiat ostrołęcki, województwo mazowieckie, 07-436, Polska"
+  },
+  {
+    "name": "Bach & Nurup",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/bach-nurup/",
+    "description": "A meeting of culinary cultures gives Bach & Nurup its distinctive identity, blending New York verve, French technique and Japanese sensibility in the heart of Aalborg. Behind the venture are chef Christian Nurup and restaurant director Nadia Bach, whose complementary talents shape both the kitchen and the dining experience. The menus move effortlessly between Nordic ingredients, Asian accents and classical craftsmanship. Open from morning coffee and freshly baked pastries to ambitious evening tasting menus, it is a vibrant addition to the city’s gastronomic scene. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/due-9d768e90.webp",
+    "address": "",
+    "city": "",
+    "lat": 57.0477981,
+    "lon": 9.9181702,
+    "geocode_query": "Bach & Nurup Denmark",
+    "geocode_display_name": "Bach & Nurup, Algade, Havnefronten, Vestbyen, Aalborg, Aalborg Kommune, Region Nordjylland, 9000, Danmark"
   },
   {
     "name": "Bader Hotel",
@@ -235,7 +347,7 @@
     "lat": 52.3902535,
     "lon": 4.8875128,
     "geocode_query": "Bak Netherlands",
-    "geocode_display_name": "BAK, Van Diemenstraat, Zeeheldenbuurt, West, Amsterdam, Noord-Holland, Nederland, 1013 PM, Nederland"
+    "geocode_display_name": "BAK, 408, Van Diemenstraat, Zeeheldenbuurt, West, Amsterdam, Noord-Holland, Nederland, 1013 CR, Nederland"
   },
   {
     "name": "Bakea",
@@ -246,8 +358,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2025/07/platos_02.1800x0.jpg",
     "address": "",
     "city": "",
-    "lat": 42.8942266,
-    "lon": -2.1726309,
+    "lat": 42.8936855,
+    "lon": -2.1730032,
     "geocode_query": "Bakea Spain",
     "geocode_display_name": "Bakea, Altsasu / Alsasua, Sakana, Navarra, Navarra / Nafarroa, 31800, España"
   },
@@ -334,6 +446,20 @@
     "lon": 15.1202908,
     "geocode_query": "Biskup Czech Republic",
     "geocode_display_name": "Velká Kvočna, Bezděčín, Frýdštejn, okres Jablonec nad Nisou, Liberecký kraj, 463 42, Česko"
+  },
+  {
+    "name": "Bistro Lupa",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-bistro-lupa/",
+    "description": "Who says plant-based cooking has to play by different rules? At this lively neighbourhood bistro in Østerbro, vegetables and fungi are treated with the same ambition usually reserved for the finest cuts of meat. Chef Brett Lavender draws on seasonal produce, wild-foraged ingredients and mushrooms from the restaurant’s own urban farm, turning them into dishes rich in texture, depth and personality. Even the cocktails get an inventive twist, with fermentation taking the place of citrus. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/Butternut-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.232321,
+    "lon": 11.7581203,
+    "geocode_query": "Bistro Denmark",
+    "geocode_display_name": "Bistro, Ringstedgade, Næstved, Næstved Kommune, Region Sjælland, 4700, Danmark"
   },
   {
     "name": "Bistro na Peci",
@@ -546,6 +672,20 @@
     "geocode_display_name": "Brösl, 23, Wohlmutstraße, Stuwerviertel, Leopoldstadt, Katastralgemeinde Leopoldstadt, Leopoldstadt, Wien, 1020, Österreich"
   },
   {
+    "name": "Brøndums hotel",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/brondums-hotel/",
+    "description": "A taste of Skagen’s rich culinary heritage unfolds through freshly caught seafood, seasonal ingredients and classic Danish craftsmanship. Inspired by the surrounding coast and local producers, the kitchen brings timeless traditions into the present, complemented by an impressive wine cellar of more than 700 selections. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/AW4A0025_low.jpg.webp",
+    "address": "",
+    "city": "",
+    "lat": 57.7249076,
+    "lon": 10.598309,
+    "geocode_query": "Brøndums hotel Denmark",
+    "geocode_display_name": "Brøndums Hotel, Mendisvej, Østerby, Skagen, Frederikshavn Kommune, Region Nordjylland, 9990, Danmark"
+  },
+  {
     "name": "Cabrio",
     "country": "Hungary",
     "category": "Restaurant",
@@ -638,10 +778,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Skarmavbild-2026-10-12-kl.-13.42.37-1024x529.png",
     "address": "",
     "city": "",
-    "lat": 37.9421222,
-    "lon": 23.6319992,
+    "lat": 37.9447785,
+    "lon": 23.6341173,
     "geocode_query": "Cantina Greece",
-    "geocode_display_name": "Cantina, Ακτή Βασιλειάδη, Άγιος Φανούριος, Δημοτική Ενότητα Δραπετσώνας, 5η Κοινότητα Πειραιά, Δήμος Πειραιώς, Περιφερειακή Ενότητα Πειραιώς, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 186 48, Ελλάς"
+    "geocode_display_name": "Cantina, Ηετιώνεια Ακτή, Άγιος Διονύσιος, 5η Κοινότητα Πειραιά, Πειραιάς, Δήμος Πειραιώς, Περιφερειακή Ενότητα Πειραιώς, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 185 10, Ελλάς"
   },
   {
     "name": "Caro",
@@ -795,7 +935,7 @@
     "lat": 38.6014411,
     "lon": -7.8890927,
     "geocode_query": "Convento do Espinheiro Portugal",
-    "geocode_display_name": "Convento do Espinheiro, Estrada do Espinheiro, Espinheiro, Patão, Canaviais, Évora, 7002-502, Portugal"
+    "geocode_display_name": "Convento do Espinheiro, CM 1089, Espinheiro, Canaviais, Évora, 7002-502, Portugal"
   },
   {
     "name": "Crabshakk",
@@ -820,10 +960,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/09/Herbergszimmer_I-scaled-1.jpg",
     "address": "",
     "city": "",
-    "lat": 46.9554421,
-    "lon": 8.3693747,
+    "lat": 46.955503,
+    "lon": 8.3694364,
     "geocode_query": "Culinarium Alpinum Switzerland",
-    "geocode_display_name": "Culinarium Alpinum, Mürgstrasse, Stans, Nidwalden, 6371, Schweiz / Suisse / Svizzera / Svizra"
+    "geocode_display_name": "Culinarium Alpinum, 18, Mürgstrasse, Stans, Nidwalden, 6370, Schweiz / Suisse / Svizzera / Svizra"
   },
   {
     "name": "Culler de Pau",
@@ -994,6 +1134,20 @@
     "geocode_display_name": "Domaine Les Bruyères, Chemin du Stade, Raisinières, Bruyères, Beaumont-Monteux, Valence, Drôme, Auvergne-Rhône-Alpes, France métropolitaine, 26600, France"
   },
   {
+    "name": "Domestic",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-aarhus-domestic/",
+    "description": "Forget the usual luxury ingredients. At Domestic, the culinary imagination stretches far beyond the familiar, with a kitchen committed to cooking exclusively with Danish produce. Fermentation, pickling and preservation open up a world of flavour, while the changing seasons set the pace. Housed in a characterful building in Aarhus’ Latin Quarter, the restaurant strikes a fine balance between ambitious cooking and genuine warmth. Serious gastronomy, without the stiff upper lip. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/12/Rhubarb-and-Pine-summer-2026-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 56.1591498,
+    "lon": 10.2115416,
+    "geocode_query": "Domestic Denmark",
+    "geocode_display_name": "Restaurant Domestic, Mejlgade, Midtbyen, Aarhus Ø, Frederiksbjerg, Aarhus, Aarhus Kommune, Region Midtjylland, 8000, Danmark"
+  },
+  {
     "name": "Eco Hotel El Agua",
     "country": "Spain",
     "category": "Hotel",
@@ -1160,6 +1314,20 @@
     "lon": 19.0384966,
     "geocode_query": "Esca Hungary",
     "geocode_display_name": "Habsburg lépcső, Vár, I. kerület, Budapest, 1013, Magyarország"
+  },
+  {
+    "name": "ESSE",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/esse/",
+    "description": "Inside a former 19th-century warehouse in Copenhagen’s Nordhavn, chef Matt Orlando is rewriting the rules of modern Nordic cooking. At ESSE, flavour comes first, but curiosity drives everything. Danish produce takes centre stage, while fermentation, ingenious use of ingredients and a playful approach to technique bring unexpected depth to the plate. A place where culinary ambition meets an easy-going spirit, and nothing is taken for granted. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/01/FishDish_4-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.7068122,
+    "lon": 12.593848,
+    "geocode_query": "ESSE Denmark",
+    "geocode_display_name": "ESSE Restaurant, Trelleborggade, Marmormolen, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2150, Danmark"
   },
   {
     "name": "Etapa",
@@ -1468,6 +1636,34 @@
     "lon": 8.0232916,
     "geocode_query": "Grandhotel Giessbach Switzerland",
     "geocode_display_name": "Grandhotel Giessbach, 1201, Giessbach, Axalp, Brienz (BE), Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3855, Schweiz / Suisse / Svizzera / Svizra"
+  },
+  {
+    "name": "Grim",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/grim/",
+    "description": "With roots firmly planted in the soil of North Jutland, Grim brings a distinctly rural sensibility to Copenhagen’s Østerbro district. Chef Casper Nielsen grew up on his family’s farm in Vendsyssel, and its vegetables, free-range animals and agricultural traditions remain central to his cooking. Over glowing embers, seasonal ingredients acquire a beautiful smokiness, while a straightforward, produce-led philosophy keeps the flavours in sharp focus. Honest, elemental cooking with a distinctly Nordic accent. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/dish-fish-Coc3Mjjz.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6946659,
+    "lon": 12.5706939,
+    "geocode_query": "Grim Denmark",
+    "geocode_display_name": "Restaurant Grim, Ryesgade, Østervold, Østerbro, København, Københavns Kommune, Region Hovedstaden, 1352, Danmark"
+  },
+  {
+    "name": "Gro spiseri",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-gro-spiseri/",
+    "description": "Dinner with a view, but not the kind you might expect. Perched above Copenhagen in a rooftop greenhouse, Gro Spiseri offers a dining experience where the garden is both the setting and the starting point. Around one communal table, guests gather for a seasonal menu shaped by the rooftop farm and its immediate surroundings. Vegetables, herbs and freshly harvested produce take centre stage, while the convivial atmosphere makes strangers feel like old friends. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/OsterGro-3-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.7112828,
+    "lon": 12.564172,
+    "geocode_query": "Gro spiseri Denmark",
+    "geocode_display_name": "Gro spiseri, Æbeløgade, Lyngbyvejskvarteret, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark"
   },
   {
     "name": "Grön",
@@ -1870,8 +2066,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Studio-Aline-Friant-Hoste-116.jpg.webp",
     "address": "",
     "city": "",
-    "lat": 51.2210248,
-    "lon": 4.4062475,
+    "lat": 51.2210482,
+    "lon": 4.4061087,
     "geocode_query": "Hotel Franq Belgium",
     "geocode_display_name": "Hotel Franq, 10, Kipdorp, Universiteitsbuurt, Antwerpen, Vlaanderen, 2000, België / Belgique / Belgien"
   },
@@ -1887,7 +2083,7 @@
     "lat": 63.7293655,
     "lon": 8.8288717,
     "geocode_query": "Hotel Frøya Norway",
-    "geocode_display_name": "Hotell Frøya, Rådhusgata, Midtsian, Grønnskaget, Sistranda, Frøya, Trøndelag, 7260, Norge"
+    "geocode_display_name": "Hotell Frøya, Sørveien, Midtsian, Grønnskaget, Sistranda, Frøya, Trøndelag, 7260, Norge"
   },
   {
     "name": "Hotel Gilbert",
@@ -2097,7 +2293,7 @@
     "lat": 33.2529651,
     "lon": -8.5024832,
     "geocode_query": "Hotel France",
-    "geocode_display_name": "Hotel France ( Ex Atlantis ), Avenue Moulay Abdelhafid, Port d'El Jadida, Place El Hansali ساحة الحنصلي, 2ème Arrondissement, pachalik d'El Jadida ⵍⵊⴰⴷⵉⴷⴰ الجديدة, Province d'El Jadida إقليم الجديدة, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 24010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
+    "geocode_display_name": "Hotel France ( Ex Atlantis ), Avenue Suez, Place El Hansali, Place El Hansali ساحة الحنصلي, 2ème Arrondissement, pachalik d'El Jadida ⵍⵊⴰⴷⵉⴷⴰ الجديدة, Province d'El Jadida إقليم الجديدة, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 24010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
   },
   {
     "name": "Hotel Rum",
@@ -2114,6 +2310,20 @@
     "geocode_display_name": "Hotel Rum, 4, Királyi Pál utca, Pest, Belváros, V. kerület, Budapest, 1053, Magyarország"
   },
   {
+    "name": "Hotel Sanders",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/hotel-sanders/",
+    "description": "Hotel Sanders offers an intimate dining experience at Sanders Kitchen, where international inspiration meets familiar classics. Quality produce, thoughtful preparation and attention to detail shape the menu. Its rooftop and courtyard add inviting spaces for relaxed dining and social gatherings. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Sanders_Juni_2025_DanielRasmussen-00504-scaled-1.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6784296,
+    "lon": 12.5875614,
+    "geocode_query": "Hotel Sanders Denmark",
+    "geocode_display_name": "Hotel Sanders, Tordenskjoldsgade, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1055, Danmark"
+  },
+  {
     "name": "Hotel Schani",
     "country": "Austria",
     "category": "Hotel",
@@ -2122,10 +2332,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/09/hotel-schani-wien-lobby-sitzplaetze-fenster-3_006aca0138454663ac22be-2-2.jpg",
     "address": "",
     "city": "",
-    "lat": 48.2145212,
-    "lon": 16.2845866,
+    "lat": 48.2339868,
+    "lon": 16.4209462,
     "geocode_query": "Hotel Schani Austria",
-    "geocode_display_name": "Bio-Hotel Schani Wienblick, 32, Johann-Staud-Straße, Katastralgemeinde Ottakring, Ottakring, Wien, 1160, Österreich"
+    "geocode_display_name": "Hotel Schani UNO City, 16, Wagramer Straße, Katastralgemeinde Kaisermühlen, Donaustadt, Wien, 1220, Österreich"
   },
   {
     "name": "Hotel Schweizerhof",
@@ -2139,7 +2349,7 @@
     "lat": 47.3768257,
     "lon": 8.5393966,
     "geocode_query": "Hotel Schweizerhof Switzerland",
-    "geocode_display_name": "Hotel Schweizerhof, Bahnhofstrasse, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+    "geocode_display_name": "Hotel Schweizerhof, Lintheschergasse, City, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
   },
   {
     "name": "Hotel St. George",
@@ -2192,10 +2402,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/11/226_VictoriaSuite_v4_1.jpg.webp",
     "address": "",
     "city": "",
-    "lat": 60.3933313,
-    "lon": 5.330319,
+    "lat": 60.3933496,
+    "lon": 5.330316,
     "geocode_query": "Hotel Victoria Norway",
-    "geocode_display_name": "Hotel Victoria Bergen, Kong Oscars gate, Marken, Skuteviken, Bergenhus, Bergen, Vestland, 5017, Norge"
+    "geocode_display_name": "Breeze Hotel Victoria, Kong Oscars gate, Marken, Skuteviken, Bergenhus, Bergen, Vestland, 5017, Norge"
   },
   {
     "name": "Hotell Stallbacken",
@@ -2223,7 +2433,7 @@
     "lat": 52.2511435,
     "lon": 21.0360382,
     "geocode_query": "hub.praga Poland",
-    "geocode_display_name": "Hub.Praga, Jagiellońska, Skaryszew, Stara Praga, Praga-Północ, Warszawa, województwo mazowieckie, 03-721, Polska"
+    "geocode_display_name": "Hub.Praga, 22, Jagiellońska, Skaryszew, Stara Praga, Praga-Północ, Warszawa, województwo mazowieckie, 03-719, Polska"
   },
   {
     "name": "Humus x Hortense",
@@ -2238,6 +2448,20 @@
     "lon": 4.3703813,
     "geocode_query": "Humus x Hortense Belgium",
     "geocode_display_name": "Humus x Hortense, Rue de Vergnies - de Vergniesstraat, Flagey, Ixelles - Elsene, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, 1050, België / Belgique / Belgien"
+  },
+  {
+    "name": "Hærværk",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-aarhus-haervaerk/",
+    "description": "Convention is there to be challenged at Hærværk, a restaurant whose very name – meaning vandalism – hints at its rebellious streak. Rather than following a fixed culinary formula, the kitchen lets the availability of exceptional ingredients dictate the menu, sometimes changing direction at a moment’s notice. Small-scale producers, carefully sourced fish and whole-animal cooking inform a cuisine that is inventive yet refreshingly unfussy. Add a bohemian dining room and an intriguing selection of natural wines, and you have a restaurant with real character. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/Haervaerk_Chefmade_RAISFOTO_8309-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 56.1477439,
+    "lon": 10.1962764,
+    "geocode_query": "Hærværk Denmark",
+    "geocode_display_name": "Restaurant Hærværk, Frederiks Allé, Langenæs, Frederiksbjerg, Aarhus, Aarhus Kommune, Region Midtjylland, 8000, Danmark"
   },
   {
     "name": "Héron Petit Restaurant",
@@ -2360,10 +2584,24 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/02/Skarmavbild-2026-09-16-kl.-11.32.41-765x1024.png",
     "address": "",
     "city": "",
-    "lat": 52.6179977,
-    "lon": 6.9797177,
+    "lat": 52.615587,
+    "lon": 6.9728177,
     "geocode_query": "Julius Ernst Germany",
     "geocode_display_name": "Ernst-Julius-Straße, Alexisdorf, Neugnadenfeld, Ringe, Samtgemeinde Emlichheim, Landkreis Grafschaft Bentheim, Niedersachsen, 49824, Deutschland"
+  },
+  {
+    "name": "Kadeau",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-kadeau/",
+    "description": "A piece of Bornholm in the heart of Copenhagen, where island traditions meet the energy of the city. At Kadeau, the flavours, ingredients and culinary heritage of the island are reimagined through a deeply personal and inventive kitchen. Wild herbs, coastal ingredients and carefully preserved summer produce find new expressions in an intricate tasting menu. Precision, creativity and a strong sense of place come together in a dining experience that is both intimate and distinctly Nordic. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/12/0I2A2981-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6722547,
+    "lon": 12.5888555,
+    "geocode_query": "Kadeau Denmark",
+    "geocode_display_name": "Kadeau København, Wildersgade, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1408, Danmark"
   },
   {
     "name": "Kartause",
@@ -2458,8 +2696,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Skarmavbild-2026-10-09-kl.-08.43.56-760x1024.png",
     "address": "",
     "city": "",
-    "lat": 50.1061223,
-    "lon": 14.3607212,
+    "lat": 50.1054681,
+    "lon": 14.3593556,
     "geocode_query": "Korek Czech Republic",
     "geocode_display_name": "Korek, V Šáreckém údolí, Jenerálka, Praha 6, obvod Praha 6, Praha, 162 00, Česko"
   },
@@ -2472,10 +2710,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Skarmavbild-2026-10-08-kl.-15.40.17.png",
     "address": "",
     "city": "",
-    "lat": 50.0771199,
-    "lon": 14.4506553,
+    "lat": 50.0699896,
+    "lon": 14.4512169,
     "geocode_query": "KRO Czech Republic",
-    "geocode_display_name": "Kro Coffee and Bakery, 66, Vinohradská, Žižkov, obvod Praha 3, Praha, 130 00, Česko"
+    "geocode_display_name": "KRO Vršovice, 43/30, Moskevská, Vinohrady, Praha 10, obvod Praha 10, Praha, 101 00, Česko"
   },
   {
     "name": "Ktima Bellou",
@@ -2559,7 +2797,7 @@
     "lat": 41.7467821,
     "lon": 0.9145441,
     "geocode_query": "La Farm Spain",
-    "geocode_display_name": "La Farm, Camí de Filella, Urbanització d'Antoni Gaudí, Bellcaire d'Urgell, Noguera, Lleida, Catalunya, 25337, España"
+    "geocode_display_name": "La Farm, C-53, Bellcaire d'Urgell, Noguera, Lleida, Catalunya, 25337, España"
   },
   {
     "name": "La Mercerie",
@@ -2668,10 +2906,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/DSCF7399-Edit-2-Copy1_1290x978.jpg",
     "address": "",
     "city": "",
-    "lat": 48.8815956,
-    "lon": 2.3372621,
+    "lat": 48.8816252,
+    "lon": 2.3372503,
     "geocode_query": "Le Pigalle France",
-    "geocode_display_name": "Le Pigalle, 9, Rue Frochot, Quartier Saint-Georges, Paris 9e Arrondissement, Paris, Île-de-France, France métropolitaine, 75009, France"
+    "geocode_display_name": "Le Pigalle, Rue Frochot, Quartier Saint-Georges, Paris 9e Arrondissement, Paris, Île-de-France, France métropolitaine, 75009, France"
   },
   {
     "name": "Les Bords de Mer",
@@ -2856,6 +3094,20 @@
     "geocode_display_name": "Lysebu, Voksen skog, Vestre Aker, Oslo, Norge"
   },
   {
+    "name": "Lyst",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-velje-lyst/",
+    "description": "Architecture and gastronomy enter into a remarkable conversation at LYST, set inside the sculptural Fjordenhus on Vejle’s waterfront. Here, the experience extends well beyond the plate, with light, sound, design and the surrounding fjord all playing their part. The kitchen builds an ever-changing tasting menu around the seasons and the richness of the local landscape, drawing on ingredients from land and sea. A confident, immersive expression of contemporary Nordic dining, where every detail has a purpose. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/SNACK_JAMMYDODGERCRUSTADE-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 54.8987907,
+    "lon": 8.7687448,
+    "geocode_query": "Lyst Denmark",
+    "geocode_display_name": "Lyst, Tønder Kommune, Region Syddanmark, Danmark"
+  },
+  {
     "name": "L’air du temps",
     "country": "Belgium",
     "category": "Restaurant",
@@ -2938,6 +3190,20 @@
     "lon": -9.1894301,
     "geocode_query": "Magnolia Portugal",
     "geocode_display_name": "Magnolia, Rua Galileu Galilei, Carnide, Lisboa, 1500-909, Portugal"
+  },
+  {
+    "name": "Magny",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/magny/",
+    "description": "At Magny, fine dining comes with a front-row seat. Built around an intimate counter for just 16 guests, the restaurant invites diners to follow the kitchen at close quarters as chef Jonas Mikkelsen turns carefully sourced ingredients into a succession of beautifully judged dishes. After 16 years at Hotel Frederiksminde, Mikkelsen brings considerable experience to this new Copenhagen venture, but the approach is anything but ostentatious: flavour takes precedence over elaborate presentation, and craftsmanship speaks for itself. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-19.47.17-827x1024.png",
+    "address": "",
+    "city": "",
+    "lat": null,
+    "lon": null,
+    "geocode_query": null,
+    "geocode_display_name": null
   },
   {
     "name": "Mama Shelter",
@@ -3094,6 +3360,20 @@
     "geocode_display_name": "Michelberger, 1, Königsberger Straße, Herz-Jesu-Viertel, Stadtmitte, Aschaffenburg, Bayern, 63739, Deutschland"
   },
   {
+    "name": "Mielcke & Hurtigkarl",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/mielcke-hurtigkarl/",
+    "description": "Photo: Andreas Raun Rosendahl & Lise Ørtvig In theory, it sounds like a delicate balance between aesthetics and substance, between Asian elegance and Nordic rusticity. In practice, it works remarkably well! This is thoughtful, creative gastronomy of the highest calibre. Not many restaurants have a gastronomic identity as distinctive as yours. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/MH-maj-2024-41-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6747014,
+    "lon": 12.5309092,
+    "geocode_query": "Mielcke & Hurtigkarl Denmark",
+    "geocode_display_name": "Mielcke & Hurtigkarl, Pile Allé, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1806, Danmark"
+  },
+  {
     "name": "Miiro Borneta",
     "country": "Spain",
     "category": "Hotel",
@@ -3136,6 +3416,20 @@
     "geocode_display_name": "Mokonuts Cafe and Bakery, 5, Rue Saint-Bernard, Quartier Sainte-Marguerite, Paris 11e Arrondissement, Paris, Île-de-France, France métropolitaine, 75011, France"
   },
   {
+    "name": "Molskroen",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-ebeltoft-molskroen/",
+    "description": "With the rolling hills of Mols Bjerge on one side and the sea just beyond, Molskroen is a destination where the setting is very much part of the experience. Inside this elegant seaside inn, the kitchen brings together local ingredients and influences from further afield in a confident, contemporary style. Expect thoughtful combinations, precise cooking and plenty of attention to flavour. A place where classic Danish inn hospitality meets a more adventurous approach to gastronomy. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/Molskroen_RAIS997090-e1733759712672-826x1024.png",
+    "address": "",
+    "city": "",
+    "lat": 56.22935,
+    "lon": 10.60464,
+    "geocode_query": "Molskroen Denmark",
+    "geocode_display_name": "Molskroen, Hovedgaden, Femmøller Strand, Femmøller, Syddjurs Kommune, Region Midtjylland, 8400, Danmark"
+  },
+  {
     "name": "Moment",
     "country": "Switzerland",
     "category": "Restaurant",
@@ -3148,6 +3442,20 @@
     "lon": 7.4536634,
     "geocode_query": "Moment Switzerland",
     "geocode_display_name": "moment, Antoniergässchen, Weisses Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3000, Schweiz / Suisse / Svizzera / Svizra"
+  },
+  {
+    "name": "Moment",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/moment-2/",
+    "description": "What happens when a restaurant lets nature call the shots? At Moment, the answer is a constantly evolving culinary expression rooted in its own garden, farm and the surrounding landscape of Mols Bjerge. Vegetables take the lead, wild ingredients add intrigue, and fermentation captures flavours at their peak. There is a genuine sense of exploration here, where the kitchen, the seasons and a thoughtful approach to hospitality are all part of the same story. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/MOMENTtest1-2-2.jpeg",
+    "address": "",
+    "city": "",
+    "lat": 55.0597807,
+    "lon": 10.6064817,
+    "geocode_query": "Moment Denmark",
+    "geocode_display_name": "Moment of Duality, Centrumpladsen, Klostervænget, Belvedere, Svendborg, Svendborg Kommune, Region Syddanmark, 5700, Danmark"
   },
   {
     "name": "Monte",
@@ -3218,6 +3526,20 @@
     "lon": -5.7961312,
     "geocode_query": "Moss Scotland",
     "geocode_display_name": "Moss, Acharacle, Highland, Alba / Scotland, PH36 4JU, United Kingdom"
+  },
+  {
+    "name": "Mota",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-nykobing-sjaelland-mota/",
+    "description": "A former psychiatric hospital may seem an unlikely setting for culinary inspiration, but at MOTA, its history becomes part of the narrative. Chef Claus Henriksen draws on the extraordinary natural larder of Odsherred, with the Isefjord, surrounding forests and fertile farmland providing an ever-changing palette. Vegetables, herbs, seafood and wild ingredients are transformed into imaginative, often surprising compositions. A highly personal cuisine that combines a playful spirit with a profound sense of place. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/8A469A53-E142-4A1D-900F-C0E75AFE790866-683x1024.png",
+    "address": "",
+    "city": "",
+    "lat": 55.9094452,
+    "lon": 11.6593019,
+    "geocode_query": "Mota Denmark",
+    "geocode_display_name": "Restaurant MOTA, Annebergparken, Moseby, Odsherred Kommune, Region Sjælland, 4500, Danmark"
   },
   {
     "name": "Màloma",
@@ -3430,6 +3752,20 @@
     "geocode_display_name": "Ravintola Nolla, 22, Fredrikinkatu, Viiskulma, Punavuori, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00120, Suomi / Finland"
   },
   {
+    "name": "Noma",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/noma/",
+    "description": "Noma makes it’s comeback in the 360°Eat Guide after a turbulent and difficult period, that not only rocked the organisation itself, but also left it’s mark on Denmark’s restaurant industry. Noma has used the experience to move forward, strengthening and refining its working methods, guidelines and communication, both internally and externally. The ingredients remain among the finest available, relationships with producers and suppliers have grown even stronger, and when it comes to leadership, we doubt there is a more thoughtful, attentive and transparent organisation to be found. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/12/DSC0360.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6825096,
+    "lon": 12.6107888,
+    "geocode_query": "Noma Denmark",
+    "geocode_display_name": "Noma, Bjørnekloen, Christiania, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1441, Danmark"
+  },
+  {
     "name": "Ntounias",
     "country": "Greece",
     "category": "Restaurant",
@@ -3442,6 +3778,20 @@
     "lon": 24.014799,
     "geocode_query": "Ntounias Greece",
     "geocode_display_name": "Ντουνιας, Παπαδολιανά - Θέρισο, Σoμaτa, Δρακόνα, Δήμος Χανίων, Περιφερειακή Ενότητα Χανίων, Περιφέρεια Κρήτης, Αποκεντρωμένη Διοίκηση Κρήτης, 731 00, Ελλάς"
+  },
+  {
+    "name": "Ny Hattenæs",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/ny-hattenaes/",
+    "description": "Surrounded by forests and overlooking the tranquil waters of Lake Silkeborg, this historic retreat celebrates the simple pleasures of good food. Thoughtfully prepared breakfasts, carefully selected ingredients and a warm sense of hospitality set the tone for a relaxed culinary experience close to nature. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/sovaerelse-hems-hotel-ny-hattenaes-02.jpg",
+    "address": "",
+    "city": "",
+    "lat": 56.1481521,
+    "lon": 9.5809097,
+    "geocode_query": "Ny Hattenæs Denmark",
+    "geocode_display_name": "Ny Hattenæs, Hattenæs, Silkeborg, Silkeborg Kommune, Region Midtjylland, 8600, Danmark"
   },
   {
     "name": "O Secadeiro",
@@ -3469,7 +3819,7 @@
     "lat": 52.0964839,
     "lon": 5.1476077,
     "geocode_query": "Op Oost Netherlands",
-    "geocode_display_name": "Fort de Bilt, Biltsestraatweg ventweg, Rijnsweerd, Wilhelminapark, Rijnsweerd, Oost, Utrecht, Nederland, 3584 BE, Nederland"
+    "geocode_display_name": "Fort de Bilt, Merkesstraat, Rijnsweerd, Wilhelminapark, Rijnsweerd, Oost, Utrecht, Nederland, 3584 BE, Nederland"
   },
   {
     "name": "Osloslo",
@@ -3550,10 +3900,24 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/10/Skarmavbild-2026-10-21-kl.-14.39.26-881x1024.png",
     "address": "",
     "city": "",
-    "lat": 48.8631928,
-    "lon": 2.3566053,
+    "lat": 48.8633016,
+    "lon": 2.3566354,
     "geocode_query": "Parcelles France",
     "geocode_display_name": "Parcelles, Rue Chapon, Quartier Sainte-Avoye, Paris 3e Arrondissement, Paris, Île-de-France, France métropolitaine, 75003, France"
+  },
+  {
+    "name": "Parsley Saloon",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/parsley-saloon/",
+    "description": "Intimacy is part of the appeal at Parsley Salon, where just six tables create the feeling of being welcomed into someone’s private dining room. Chef Allan Schultz builds an elaborate seasonal menu around ingredients gathered from forests, coastlines and family gardens, complemented by produce from carefully selected farms. The cooking is intricate and polished, yet never loses sight of the natural character of its ingredients. Thoughtfully composed wine and non-alcoholic pairings complete an experience where generosity and precision coexist. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-19.51.43.png",
+    "address": "",
+    "city": "",
+    "lat": 55.737355,
+    "lon": 12.5753373,
+    "geocode_query": "Parsley Denmark",
+    "geocode_display_name": "Parsley Salon, Strandvejen, Hellerup, Gentofte Kommune, Region Hovedstaden, 2900, Danmark"
   },
   {
     "name": "Patio",
@@ -3833,7 +4197,7 @@
     "lat": 47.2097861,
     "lon": 8.6341326,
     "geocode_query": "Rechberg 1837 Switzerland",
-    "geocode_display_name": "Rechberg, Schönenberg, Wädenswil, Bezirk Horgen, Zürich, 8820, Schweiz / Suisse / Svizzera / Svizra"
+    "geocode_display_name": "Rechberg, Schönenberg ZH, Wädenswil, Bezirk Horgen, Zürich, 8820, Schweiz / Suisse / Svizzera / Svizra"
   },
   {
     "name": "Recoin",
@@ -3904,6 +4268,20 @@
     "lon": 5.746152,
     "geocode_query": "Restaurant K2 Norway",
     "geocode_display_name": "Restaurant K2, Pedersgata, Jammerdalen, Blåsenborg, Storhaug, Stavanger, Rogaland, 4013, Norge"
+  },
+  {
+    "name": "Restaurant Lille Mølle",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurant-lille-molle/",
+    "description": "Set inside a historic windmill dating back to 1669, Lille Mølle offers a striking setting for contemporary gastronomy. Here, vegetables and seafood provide much of the inspiration, translated into carefully composed dishes with a focus on clarity, depth and intense flavour. The cooking is inventive without losing sight of the ingredients themselves, while the unusual surroundings add a sense of history and intimacy. A distinctive Copenhagen address where past and present meet around the table. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Lille-Molle-Menu_06.03.26_vert-6-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6713871,
+    "lon": 12.5963254,
+    "geocode_query": "Restaurant Lille Mølle Denmark",
+    "geocode_display_name": "Restaurant Lille Mølle, Christianshavns Voldgade, Gammelholm, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1426, Danmark"
   },
   {
     "name": "Restaurant OZ",
@@ -3988,6 +4366,34 @@
     "lon": 13.3267901,
     "geocode_query": "Rosso Germany",
     "geocode_display_name": "Rosso, 24, Helmholtzstraße, Spreestadt Charlottenburg, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10587, Deutschland"
+  },
+  {
+    "name": "Rox Resort",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/rox-resort/",
+    "description": "At Rox Resort, dining is an experience in its own right. Smith Brasserie serves refined classics with unexpected touches, while the poolside Dumpling Bar offers Asian-inspired small plates. Quality ingredients, carefully selected wines and a relaxed coastal setting define the resort’s culinary identity. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/DSC08748-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.4731471,
+    "lon": 12.1958127,
+    "geocode_query": "Rox Resort Denmark",
+    "geocode_display_name": "Rox Resort, Nordstranden, Køge, Køge Kommune, Region Sjælland, 4600, Danmark"
+  },
+  {
+    "name": "Ruths Hotel",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/ruths-hotel/",
+    "description": "Where French culinary traditions meet the raw beauty of Skagen, a distinctive dining experience unfolds. At Ruths Brasserie and Okê, seasonal ingredients, local produce and international inspiration come together through refined craftsmanship and a deep appreciation for flavour. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/csm_0047_0e8a327581.jpg",
+    "address": "",
+    "city": "",
+    "lat": 57.7268846,
+    "lon": 10.5215081,
+    "geocode_query": "Ruths Hotel Denmark",
+    "geocode_display_name": "Ruths Hotel, Hans Ruths Vej, Gl. Skagen, Højen, Skagen, Frederikshavn Kommune, Region Nordjylland, 9990, Danmark"
   },
   {
     "name": "Révcsárda",
@@ -4088,6 +4494,20 @@
     "geocode_display_name": "Sapientia Boutique Hotel, 9, Largo Augusto Hilário, Sé Nova, Alta, Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), Coimbra, 3000-062, Portugal"
   },
   {
+    "name": "Scandic Spectrum",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/scandic-spectrum/",
+    "description": "Nordic culinary traditions meet international influences at Nordbo – Nordic Social. With seasonal ingredients, organic produce and a menu that balances Danish classics with Mediterranean-inspired dishes, the restaurant offers a relaxed and contemporary approach to hotel dining. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/images-1.webp",
+    "address": "",
+    "city": "",
+    "lat": 55.6695965,
+    "lon": 12.5739698,
+    "geocode_query": "Scandic Spectrum Denmark",
+    "geocode_display_name": "Scandic Spectrum Hotel, Under Krystallen, Postbyen, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 1562, Danmark"
+  },
+  {
     "name": "Schloss Elmau",
     "country": "Germany",
     "category": "Hotel",
@@ -4100,6 +4520,20 @@
     "lon": 11.1864855,
     "geocode_query": "Schloss Elmau Germany",
     "geocode_display_name": "Schloss Elmau, 2, In Elmau, Elmau, Krün, Landkreis Garmisch-Partenkirchen, Bayern, 82493, Deutschland"
+  },
+  {
+    "name": "Selma",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-selma/",
+    "description": "A Danish classic gets a fresh perspective at Selma, where the humble smørrebrød becomes a playground for seasonal ingredients, bold flavours and culinary imagination. Tradition is very much present, but never treated as a rulebook. Homemade rye bread provides the foundation for inventive combinations, while house-made snaps and a lively selection of beers make for natural companions. Informal, generous and full of personality, Selma gives Copenhagen’s lunch culture a welcome twist. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "",
+    "address": "",
+    "city": "",
+    "lat": 55.6847517,
+    "lon": 12.5699647,
+    "geocode_query": "Selma Denmark",
+    "geocode_display_name": "Selma, Rømersgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1360, Danmark"
   },
   {
     "name": "Septime",
@@ -4295,7 +4729,7 @@
     "lat": 53.5448133,
     "lon": 9.9491812,
     "geocode_query": "Stilwerk Germany",
-    "geocode_display_name": "stilwerk, Carsten-Rehder-Straße, Altona, Altona-Altstadt, Altona, Hamburg, 22767, Deutschland"
+    "geocode_display_name": "stilwerk, Große Elbstraße, Altona, Altona-Altstadt, Altona, Hamburg, 22767, Deutschland"
   },
   {
     "name": "Storfjord Hotel",
@@ -4338,6 +4772,20 @@
     "lon": -3.6732615,
     "geocode_query": "Suru Spain",
     "geocode_display_name": "Suru Café & Alfajores Artesanales, 50, Calle de Máiquez, Ibiza, Retiro, Madrid, Comunidad de Madrid, 28009, España"
+  },
+  {
+    "name": "Svinkløv badehotel",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/svinklov-badehote/",
+    "description": "Rooted in the wild nature of the Danish west coast, the kitchen celebrates the rhythm of the seasons. Local farmers, fishermen and producers supply fresh, often organic ingredients, transformed through biodynamic principles, permaculture and a genuine farm-to-table philosophy. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-26-kl.-11.18.44.png",
+    "address": "",
+    "city": "",
+    "lat": 57.1527819,
+    "lon": 9.3271666,
+    "geocode_query": "Svinkløv badehotel Denmark",
+    "geocode_display_name": "Svinkløv Badehotel, Svinkløvvej, Svinkløv, Jammerbugt Kommune, Region Nordjylland, Danmark"
   },
   {
     "name": "Søstrene Storaas",
@@ -4393,7 +4841,7 @@
     "lat": 47.4981214,
     "lon": 19.0691053,
     "geocode_query": "Tati Hungary",
-    "geocode_display_name": "TATI, Dohány utca, Erzsébetváros, VII. kerület, Budapest, 1072, Magyarország"
+    "geocode_display_name": "TATI, 58-62, Dohány utca, Erzsébetváros, VII. kerület, Budapest, 1074, Magyarország"
   },
   {
     "name": "Teller",
@@ -4516,10 +4964,10 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/09/IMG_8704-1000x750-1.jpg",
     "address": "",
     "city": "",
-    "lat": 48.2051731,
-    "lon": 16.3690093,
-    "geocode_query": "The Guesthouse Vienna Austria",
-    "geocode_display_name": "The Guesthouse, Führichgasse, Kärntner Viertel, Katastralgemeinde Innere Stadt, Innere Stadt, Wien, 1010, Österreich"
+    "lat": 47.795648,
+    "lon": 13.0652768,
+    "geocode_query": "The Guesthouse Austria",
+    "geocode_display_name": "The Little Guesthouse, 11, Rennbahnstraße, Parsch, Salzburg, 5020, Österreich"
   },
   {
     "name": "The Hat",
@@ -4718,6 +5166,34 @@
     "geocode_display_name": "Trasti & Trine Stengelsengården, Gargiaveien, Alta, Finnmark, 9518, Norge"
   },
   {
+    "name": "Treetop",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/treetop/",
+    "description": "Rooted in the Danish landscape, Treetop lets the seasons and the dialogue with local producers shape its culinary identity. Head chef Bjarke Jeppesen embraces the unexpected, finding inspiration in overlooked ingredients and the changing availability of produce. A thoughtfully curated wine list and house-made non-alcoholic beverages complement a dining experience driven by curiosity, craftsmanship and a strong sense of place. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/11/Skarmavbild-2026-11-24-kl.-20.40.43-816x1024.png",
+    "address": "",
+    "city": "",
+    "lat": null,
+    "lon": null,
+    "geocode_query": null,
+    "geocode_display_name": null
+  },
+  {
+    "name": "Tri",
+    "country": "Denmark",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/restaurants-agger-tr/",
+    "description": "Out where the North Sea meets the rugged landscape of Thy, TRI has found its own distinctive culinary voice. The kitchen works closely with the seasons and the surrounding region, taking a nose-to-tail approach that puts both familiar and overlooked ingredients to good use. There is a refreshing directness to the cooking, where flavour, ingenuity and a strong connection to place take precedence. A quietly confident destination that makes the journey to the coast worthwhile. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2024/12/IMG_20240827_165341_929-scaled.jpg",
+    "address": "",
+    "city": "",
+    "lat": 56.7822204,
+    "lon": 8.2330632,
+    "geocode_query": "Tri Denmark",
+    "geocode_display_name": "TRI, Vesterhavsvej, Vester Agger, Agger, Thisted Kommune, Region Nordjylland, 7770, Danmark"
+  },
+  {
     "name": "TU.REStAURANT",
     "country": "Poland",
     "category": "Restaurant",
@@ -4782,8 +5258,8 @@
     "image": "https://360eatguide.com/wp-content/uploads/2026/11/124306f1cf55c93c9351a98a26008f333ed7b8f1-5036x3357-1-scaled.webp",
     "address": "",
     "city": "",
-    "lat": 62.1926612,
-    "lon": 6.6601181,
+    "lat": 62.1931115,
+    "lon": 6.6596645,
     "geocode_query": "Union Øye Norway",
     "geocode_display_name": "Hotel Union Øye, Norangdal, Øye, Ørsta, Møre og Romsdal, 6196, Norge"
   },
@@ -4813,7 +5289,7 @@
     "lat": 45.6528737,
     "lon": 0.1500586,
     "geocode_query": "Vaisseau France",
-    "geocode_display_name": "Cité Internationale de la Bande Dessinée et de l’Image, Jardin Vert, Saint-Cybard, Angoulême, Charente, Nouvelle-Aquitaine, France métropolitaine, 16000, France"
+    "geocode_display_name": "Cité Internationale de la Bande Dessinée et de l’Image, Avenue de Cognac, Saint-Cybard, Angoulême, Charente, Nouvelle-Aquitaine, France métropolitaine, 16000, France"
   },
   {
     "name": "Valbella Resort",
@@ -4827,7 +5303,7 @@
     "lat": 46.7490908,
     "lon": 9.557539,
     "geocode_query": "Valbella Resort Switzerland",
-    "geocode_display_name": "Valbella Resort, 4, Voa Selva, Valbella, Vaz/Obervaz, Albula/Alvra, Graubünden/Grischun/Grigioni, 7077, Schweiz / Suisse / Svizzera / Svizra"
+    "geocode_display_name": "Valbella Resort, 4, Selva, Valbella, Vaz/Obervaz, Albula/Alvra, Graubünden/Grischun/Grigioni, 7077, Schweiz / Suisse / Svizzera / Svizra"
   },
   {
     "name": "Vallmo",
@@ -4926,6 +5402,20 @@
     "lon": 8.8784152,
     "geocode_query": "Vianvang Norway",
     "geocode_display_name": "Vianvang, Krosstjønnvegen, Vågå, Innlandet, 2685, Norge"
+  },
+  {
+    "name": "Villa Copenhagen",
+    "country": "Denmark",
+    "category": "Hotel",
+    "url": "https://360eatguide.com/restaurants/villa-copenhagen/",
+    "description": "Villa Copenhagen combines vibrant urban dining with a conscious approach to luxury. Its bakery and restaurants celebrate quality ingredients and creative flavours, while surplus ingredients are repurposed to reduce food waste. Certified with both Green Key and the Nordic Swan Ecolabel, the hotel puts responsible hospitality into practice. 360°Eat Guide looks beyond the plate, highlighting restaurants and hotels with a distinct identity, a strong sense of place and the courage to do things their own way. Tel +46 (0)727 400 328 Mail zero@360eatguide.com Upphovsrätten för delar av detta innehåll tillhör 360°Eat Guide © 2024. Innehållet är tillgängligt under Creative Commons-licens.",
+    "image": "https://360eatguide.com/wp-content/uploads/2026/12/VILLACPH_TESTROOM_AMSTUDIO_19-lille-2___media_library_original_1422_1807.jpg",
+    "address": "",
+    "city": "",
+    "lat": 55.6714034,
+    "lon": 12.5677356,
+    "geocode_query": "Villa Copenhagen Denmark",
+    "geocode_display_name": "Villa Copenhagen, Tietgensgade, Postbyen, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1704, Danmark"
   },
   {
     "name": "Villa Florhof",
@@ -5037,7 +5527,7 @@
     "lat": 41.6601014,
     "lon": -4.7345428,
     "geocode_query": "Boutique Hotel Spain",
-    "geocode_display_name": "Soho Boutique La Harinera, Avenida de Salamanca, Villa del Prado, Huerta del Rey, Valladolid, Castilla y León, 47003, España"
+    "geocode_display_name": "Soho Boutique La Harinera, Carril Bici José Luis López Cerrón, Villa del Prado, Huerta del Rey, Valladolid, Castilla y León, 47009, España"
   },
   {
     "name": "Wellamo",
