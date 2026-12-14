@@ -6,6 +6,12 @@
     "url": "https://360eatguide.com/restaurants/1280-krone/"
   },
   {
+    "name": "28 Posti",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/28-posti/"
+  },
+  {
     "name": "Aanaar",
     "country": "Finland",
     "category": "Restaurant",
@@ -22,6 +28,12 @@
     "country": "Germany",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/aerde-restaurants-germany/"
+  },
+  {
+    "name": "Ahimè",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/ahime/"
   },
   {
     "name": "Akra",
@@ -58,6 +70,12 @@
     "country": "Denmark",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-alouette/"
+  },
+  {
+    "name": "Alpes",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/alpes/"
   },
   {
     "name": "Alsik Hotel & Spa",
@@ -124,6 +142,12 @@
     "country": "Denmark",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/aure/"
+  },
+  {
+    "name": "Autem",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/autem/"
   },
   {
     "name": "BABA",
@@ -202,6 +226,12 @@
     "country": "Czech Republic",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/bistro-na-peci/"
+  },
+  {
+    "name": "Bistrot Bio",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/bistrot-bio/"
   },
   {
     "name": "Bombar",
@@ -342,6 +372,12 @@
     "url": "https://360eatguide.com/restaurants/caro-hotel/"
   },
   {
+    "name": "Ca’ Matilde",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/ca-matilde/"
+  },
+  {
     "name": "Celentano’s",
     "country": "Scotland",
     "category": "Restaurant",
@@ -442,6 +478,12 @@
     "country": "France",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/datil/"
+  },
+  {
+    "name": "Dattilo",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/dattilo/"
   },
   {
     "name": "De Durgerdam",
@@ -712,6 +754,12 @@
     "country": "Denmark",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/restaurants-copenhagen-gro-spiseri/"
+  },
+  {
+    "name": "Grow Restaurant",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/grow/"
   },
   {
     "name": "Grön",
@@ -1194,6 +1242,12 @@
     "url": "https://360eatguide.com/restaurants/la-latina/"
   },
   {
+    "name": "La Cerreta Osteria",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/la-cerreta-osteria/"
+  },
+  {
     "name": "La Farm",
     "country": "Spain",
     "category": "Restaurant",
@@ -1234,6 +1288,12 @@
     "country": "France",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/le-doyenne/"
+  },
+  {
+    "name": "Le Lune",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/le-lune/"
   },
   {
     "name": "Le Petit Jeudi",
@@ -1782,6 +1842,12 @@
     "url": "https://360eatguide.com/restaurants/racines/"
   },
   {
+    "name": "Radici",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/radici/"
+  },
+  {
     "name": "Rau",
     "country": "Austria",
     "category": "Restaurant",
@@ -1890,6 +1956,12 @@
     "url": "https://360eatguide.com/restaurants/revcsarda/"
   },
   {
+    "name": "Røst",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/rost-milano/"
+  },
+  {
     "name": "Sabotage",
     "country": "Norway",
     "category": "Restaurant",
@@ -1908,6 +1980,12 @@
     "url": "https://360eatguide.com/restaurants/salt/"
   },
   {
+    "name": "SanBrite",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/sanbrite/"
+  },
+  {
     "name": "Santa Barbara Eco-Beach Resort",
     "country": "Portugal",
     "category": "Hotel",
@@ -1920,10 +1998,22 @@
     "url": "https://360eatguide.com/restaurants/santa-joana-lisabon/"
   },
   {
+    "name": "Santo Palato",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/santo-palato/"
+  },
+  {
     "name": "Sapientia Boutique Hotel",
     "country": "Portugal",
     "category": "Hotel",
     "url": "https://360eatguide.com/restaurants/sapientia-boutique-hotel/"
+  },
+  {
+    "name": "Saporium",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/saporium/"
   },
   {
     "name": "Scandic Spectrum",
@@ -1996,6 +2086,12 @@
     "country": "Finland",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/restaurants-helsinki-spis/"
+  },
+  {
+    "name": "Spore",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/spore/"
   },
   {
     "name": "SPOT.",
@@ -2214,6 +2310,18 @@
     "url": "https://360eatguide.com/restaurants/trasti-trine/"
   },
   {
+    "name": "Trattoria Pennestri",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/trattoria-pennestri/"
+  },
+  {
+    "name": "Trattoria Trecca",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/trecca/"
+  },
+  {
     "name": "Treetop",
     "country": "Denmark",
     "category": "Restaurant",
@@ -2224,6 +2332,12 @@
     "country": "Denmark",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/restaurants-agger-tr/"
+  },
+  {
+    "name": "Trippa",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/trippa/"
   },
   {
     "name": "TU.REStAURANT",
@@ -2248,6 +2362,12 @@
     "country": "Scotland",
     "category": "Restaurant",
     "url": "https://360eatguide.com/restaurants/under-the-table/"
+  },
+  {
+    "name": "Une",
+    "country": "Italy",
+    "category": "Restaurant",
+    "url": "https://360eatguide.com/restaurants/une/"
   },
   {
     "name": "Union Øye",
